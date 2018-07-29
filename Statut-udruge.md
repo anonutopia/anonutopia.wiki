@@ -55,7 +55,7 @@ Ciljevi Udruge su:
 (1) Djelatnosti Udruge su:
 - razvijanje informatičkih alata i infrastrukture temeljene na blockchain tehnologiji;
 - pružanje korisničke podrške za razvijene alate i sustave članovima i široj publici;
-- podrška izvanjskim projektima srodnima ciljevima Udruge te suradnja sa srodim udrugama u zemlji i inozemstvu;
+- podrška izvanjskim projektima srodnima ciljevima Udruge te suradnja sa srodnim udrugama u zemlji i inozemstvu;
 - pružanje savjetodavnih usluga vezanih za razvijene sustave tijelima državne uprave, nevladinim organizacijama te gospodarskim subjektima;
 - provođenje tečajeva, radionica i drugih obrazovnih programa u djelokrugu Udruge;
 - organiziranje susreta, konferencija, javnih predavanja, okruglih stolova i promotivnih akcija;
