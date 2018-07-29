@@ -118,7 +118,9 @@ Pravna osoba koja želi postati članom Udruge podnosi zahtjev Savjetu Udruge, k
 (1) Člana se može isključiti :
  - ako svojim djelovanjem i ponašanjem šteti ugledu i djelatnostima Udruge,
  - ako ne izvršava obveze člana, a osobito ako ne poštuje odredbe ovog Statuta.
+
 (2) O isključivanju člana odlučuje Skupština. Prije donošenja odluke o isključenju članu se mora pružiti mogućnost obrane na Skupštini. 
+
 (3) Član se briše iz Registra članova bez posebne odluke ukoliko do kraja godine ne plati članarinu za tekuću godinu.
 
 Članak 17.
