@@ -17,8 +17,11 @@ o načinu rješavanja unutarnjih sporova i sukoba interesa te drugim pitanjima o
 Članak 2.
 
 (1) Naziv Udruge glasi: Udruga za razvoj i promicanje naprednih sustava "Anonutopia"
+
 (2) Skraćeni naziv Udruge glasi: Anonutopia.
+
 (3) Uz naziv na hrvatskom jeziku Udruga će u pravnom prometu rabiti i skraćeni naziv na engleskom jeziku, koji glasi: Anonutopia.
+
 (4) Udruga djeluje na području Republike Hrvatske. 
 
 Članak 3.
@@ -79,8 +82,11 @@ III. ČLANSTVO U UDRUZI
 Članak 11.
 
 (1) Članom Udruge može postati svaka punoljetna, poslovno sposobna osoba, koja prihvaća Statut, potpiše pristupnicu te izvrši uplatu članarine za tekuću godinu.
+
 (2) Članom Udruge mogu postati i pravne osobe. Članstvo u Udruzi one ostvaruju putem ovlaštenog predstavnika, a sukladno članku 12 ovog Statuta.
+
 (3) Članom Udruge može postati i maloljetna ili druga osoba bez poslovne sposobnosti ako za nju pristupnicu potpiše roditelj, staratelj ili drugi zakonski skrbnik. Takav član nema aktivno i pasivno biračko pravo dok ne stekne poslovnu sposobnost.
+
 (4) Članovi Udruge plaćaju godišnju članarinu u iznosu koji utvrđuje Skupština Udruge.
 
 Članak 12.
@@ -126,8 +132,11 @@ Pravna osoba koja želi postati članom Udruge podnosi zahtjev Savjetu Udruge, k
 Članak 17.
 
 (1) Spor/sukob interesa u Udruzi postoji ukoliko se radi o pravima i interesima članova Udruge kojima članovi mogu slobodno raspolagati a koji utječe na rad Udruge u cjelini odnosno ako se ona odnose na pitanja od zajedničkog interesa na sve članove. 
+
 (2) Za rješavanje sporova/sukoba interesa, Skupština imenuje arbitražno vijeće između članova Udruge. Sastav, mandat, način odlučivanja vijeća uređuju se pravilnikom koji donosi Skupština. Arbitražno vijeće u svom radu na odgovarajući način primjenjuje odredbe Zakona o mirenju.
+
 (3) Arbitražno vijeće podnosi izveštaj Skupštini koja donosi konačnu odluku.
+
 (4) Ako se spor/sukob interesa odnosi na odluke tijela upravljanja Udruge temeljem kojih se podnosi zahtjev za upis promjena u registar udruga o čemu odlučuje nadležni ured, nezadovoljni član najprije se obraća Udruzi da riješi spor/sukob interesa. Po konačnosti odluke, Udruga podnosi nadležnom uredu zahtjev za upis promjena u registar udruga zajedno s odlukom Skupštine. 
 
 
@@ -136,6 +145,7 @@ V. PREDSTAVLJANJE I ZASTUPANJE UDRUGE
 Članak 18.
 
 (1) Udrugu zastupaju tri stalna sudionika u Savjetu, koje odredi Skupština. 
+
 (2) Udrugu mogu predstavljati i zastupati i druge osobe po odluci Skupštine.
 
 VI. TIJELA UDRUGE
@@ -151,18 +161,23 @@ Skupština
 Članak 20.
 
 (1) Skupština Udruge najviše je tijelo upravljanja.
+
 (2) Skupštinu čine svi članovi udruge izuzev onih iz članka 11. stavka 3. te onih iz stavka 3. ovog članka.
 
 Članak 21.
 
 (1) Skupština zasjeda po potrebi, a najmanje jednom u tijeku jedne kalendarske godine. 
+
 (2) Sjednice Skupštine saziva Savjet Udruge.
+
 (3) Savjet je dužan sazvati skupštinu na zahtjev svakog pojedinog člana Skupštine u roku koji treba navesti u zahtjevu.
+
 (4) U slučaju da Savjet ne sazove skupštinu u traženom roku, koji ne može biti kraći od 7 dana, Skupštinu mogu sazvati najmanje tri člana Skupštine.
 
 Članak 22.
 
 (1) Sjednicu Skupštine vode moderatori Skupštine na prijedlog Savjeta Udruge ili bilo kojeg člana, a koje potvrđuje Skupština. 
+
 (2) O radu sjednice Skupštine vodi se zapisnik, koji se trajno čuva u arhivi Udruge.
 .
 Članak 23.
@@ -187,11 +202,13 @@ Skupština Udruge:
 Članak 24.
 
 (1) Odluke na skupštini donose se relativnom većinom glasova svih prisutnih članova Skupštine pri čemu se kod donošenja odluka teži konsenzusu.
+
 (2) Pravilima i smjernicama o radu Udruge detaljnije se određuje način odlučivanja i rada Skupštine.
 
 Članak 25.
 
 (1) Maloljetne osobe i punoljetne osobe lišene poslovne sposobnosti mogu sudjelovati u radu Skupštine sa svojim prijedlozima i reakcijama na prijedloge drugih, ali nemaju status članova skupštine ni pravo odlučivanja na Skupštini niti mogućnost da budu birani za stalne sudionike u Savjetu Udruge. 
+
 (2) U slučaju isteka mandata tijelima Udruge Skupštinu saziva zadnja osoba za zastupanje upisana u Registar udruga ili dva člana Udruge, koji su upisani u popis članova prije isteka mandata tijelima udruge.
 
 Savjet
@@ -199,9 +216,13 @@ Savjet
 Članak 26.
 
 (1) Savjet je izvršno tijelo Udruge i najviše tijelo upravljanja između dva zasjedanja Skupštine. 
+
 (2) Skupština Udruge bira 5 stalnih sudionika u Savjetu Udruge na mandat od godinu dana.
+
 (3) Stalne sudionike u Savjetu bira se među članovima Skupštine.
+
 (4) Stalni sudionici u Savjetu su zaduženi za novčano poslovanje, evidenciju članstva i brigu oko ostalih organizacijskih aspekata Udruge.
+
 (5) Pravilnikom Udruge detaljnije se određuje način odlučivanja i rada Savjeta, a sukladno zakonu i Statutu Udruge.
 
 Članak 27.
@@ -210,12 +231,15 @@ Savjet
  - razrješenjem od strane Skupštine,
  - na osobni zahtjev,
  - smrću.
+
 (2) Skupština Udruge može razriješiti dužnosti stalnog sudionika u Savjetu ili Savjet u cjelini ukoliko stalni sudionik u Savjetu ili Savjet u cjelini ne obavljaju dužnosti u skladu s ovim statutom ili štete ugledu Udruge.
+
 (3) Ukoliko razrješava sve stalne sudionike u Savjetu, Skupština tada bira nove stalne sudionike u Savjetu s punim mandatom, a ukoliko razrješava pojedine stalne sudionike u Savjetu, Skupština bira nove stalne sudionike u Savjetu na vrijeme do isteka mandata u čiji su sastav birani.
 
 Članak 28.
 
 (1) Savjet Udruge obavlja izvršne funkcije i druge funkcije određene ovim Statutom.
+
 (2) Savjet:
 - saziva Skupštinu Udruge,
 - organizira i rukovodi poslovanjem Udruge,
@@ -228,14 +252,19 @@ Savjet
 Članak 29.
 
 (1) Sastanci Savjeta se održavaju prema potrebi, a najmanje jednom u 3 mjeseca.
+
 (2) Sastanak Savjeta može sazvati svaki stalni sudionik u Savjetu Udruge.
+
 (3) Sastancima savjeta mogu prisustvovati i ostali članovi Skupštine kao zainteresirani sudionici u Savjetu.
+
 (4) Savjet je dužan sazvati sastanak na zahtjev svakog pojedinog člana Skupštine.
+
 (5) U slučaju da Savjet ne sazove sastanak u traženom roku, koji ne može biti kraći od 24 sata, sastanak može sazvati svaki pojedini član Skupštine, čime dobija i ovlasti djelovanja kao stalni sudionik u Savjetu, uz obavezu sazivanja Skupštine u najkraćem mogućem roku.
 
 Članak 30.
 
 (1) Odluke na sastancima Savjeta donose se relativnom većinom glasova svih prisutnih pri čemu se kod donošenja odluka teži konsenzusu.
+
 (2) Pravilima i smjernicama o radu Udruge detaljnije se određuje način odlučivanja i rada Savjeta.
 
 Članak 31.
@@ -272,8 +301,7 @@ VIII. PRESTANAK RADA UDRUGE
 Udruga prestaje s radom odlukom Skupštine ili iz razloga predviđenih zakonom. U slučaju prestanka postojanja Udruge preostala imovina će pripasti srodnoj organizaciji po izboru Skupštine ili likvidatora Udruge, u slučaju da se Skupština nije sazvala u za to zakonom predviđenom roku. 
 
 Članak 37.
-Likvidatora Udruge imenuje i opoziva Skupština. Likvidator zastupa Udrugu u postupku likvidacije te se otvaranjem likvidacijskog postupka upisuje u Registar udruga kao osoba ovlaštena za 
-zastupanje Udruge do okončanja postupka likvidacije i brisanja Udruge iz Registra udruga.
+Likvidatora Udruge imenuje i opoziva Skupština. Likvidator zastupa Udrugu u postupku likvidacije te se otvaranjem likvidacijskog postupka upisuje u Registar udruga kao osoba ovlaštena za zastupanje Udruge do okončanja postupka likvidacije i brisanja Udruge iz Registra udruga.
 
 
 X. ZAVRŠNE ODREDBE
