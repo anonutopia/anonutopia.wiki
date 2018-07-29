@@ -272,16 +272,16 @@ Savjet
 Za svoj je rad Savjet odgovoran Skupštini. Savjet na svakoj sjednici Skupštine podnosi Skupštini izvješće o svom radu. 
 
 
-VII. IMOVINA I FINANCIJSKO POSLOVANJE Udruge
+VII. IMOVINA I FINANCIJSKO POSLOVANJE UDRUGE
 
 Članak 32.
 
 Imovinu Udruge čine:
-– novčana sredstva koja je Udruga stekla uplatom članarina, dobrovoljnim prilozima i darovima, 
-– novčana sredstva koja Udruga stekne obavljanjem djelatnosti kojim se ostvaruju ciljevi, financiranjem programa i projekata Udruge iz državnog proračuna i proračuna jedinica lokalne i područne (regionalne) samouprave te fondova i/ili iz inozemnih izvora,
-– pokretne stvari, 
-– nekretnine, 
-– druga imovinska prava.
+ – novčana sredstva koja je Udruga stekla uplatom članarina, dobrovoljnim prilozima i darovima, 
+ – novčana sredstva koja Udruga stekne obavljanjem djelatnosti kojim se ostvaruju ciljevi, financiranjem programa i projekata Udruge iz državnog proračuna i proračuna jedinica lokalne i područne (regionalne) samouprave te fondova i/ili iz inozemnih izvora,
+ – pokretne stvari, 
+ – nekretnine, 
+ – druga imovinska prava.
 
 Članak 33.
 
