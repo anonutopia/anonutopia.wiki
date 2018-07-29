@@ -114,10 +114,10 @@ Pravna osoba koja želi postati članom Udruge podnosi zahtjev Savjetu Udruge, k
 Članak 15.
 
 Članstvo u Udruzi prestaje:
-- dobrovoljnim otkazivanjem članstva,
-- neplaćanjem članarine više od šest mjeseci,
-- isključenjem,
-- smrću.
+ - dobrovoljnim otkazivanjem članstva,
+ - neplaćanjem članarine više od šest mjeseci,
+ - isključenjem,
+ - smrću.
 
 Članak 16.
 
@@ -183,21 +183,21 @@ Skupština
 Članak 23.
 
 Skupština Udruge:
-- odlučuje o sazivanju redovne Skupštine Udruge,
-- utvrđuje politiku razvitka Udruge,
-- donosi i mijenja Statut te Pravila i smjernice Udruge,
-- odlučuje o udruživanju u savez s drugim organizacijama,
-- donosi financijski plan i završni račun,
-- donosi i mijenja program rada,
-- donosi druge akte i odluke vezane za rad Udruge,
-- bira i razrješuje dužnosti stalne sudionike u Savjetu Udruge,
-- razmatra i usvaja izvješća o radu Udruge,
-- daje smjernice za rad Udruge,
-- odlučuje o osnivanju arbitražnog vijeća te mu utvrđuje zadaće,
-- imenuje i opoziva likvidatora Udruge,
-- odlučuje o prestanku rada Udruge,
-- tumači Statut, Pravila i smjernice o radu te ostale dokumente Udruge,
-- obavlja i druge poslove određene zakonom ili Statutom. 
+ - odlučuje o sazivanju redovne Skupštine Udruge,
+ - utvrđuje politiku razvitka Udruge,
+ - donosi i mijenja Statut te Pravila i smjernice Udruge,
+ - odlučuje o udruživanju u savez s drugim organizacijama,
+ - donosi financijski plan i završni račun,
+ - donosi i mijenja program rada,
+ - donosi druge akte i odluke vezane za rad Udruge,
+ - bira i razrješuje dužnosti stalne sudionike u Savjetu Udruge,
+ - razmatra i usvaja izvješća o radu Udruge,
+ - daje smjernice za rad Udruge,
+ - odlučuje o osnivanju arbitražnog vijeća te mu utvrđuje zadaće,
+ - imenuje i opoziva likvidatora Udruge,
+ - odlučuje o prestanku rada Udruge,
+ - tumači Statut, Pravila i smjernice o radu te ostale dokumente Udruge,
+ - obavlja i druge poslove određene zakonom ili Statutom. 
 
 Članak 24.
 
@@ -241,13 +241,13 @@ Savjet
 (1) Savjet Udruge obavlja izvršne funkcije i druge funkcije određene ovim Statutom.
 
 (2) Savjet:
-- saziva Skupštinu Udruge,
-- organizira i rukovodi poslovanjem Udruge,
-- utvrđuje prijedlog programa djelatnosti i planove rada i Statuta koji se podnose Skupštini na razmatranje i prihvaćanje,
-- brine o izvršenju usvojenog programa rada i provedbi odluka Skupštine,
-- podnosi izvješća o radu Skupštini,
-- upravlja imovinom Udruge,
-- obavlja i druge poslove predviđene Statutom i Pravilima i smjernicama o radu Udruge.
+ - saziva Skupštinu Udruge,
+ - organizira i rukovodi poslovanjem Udruge,
+ - utvrđuje prijedlog programa djelatnosti i planove rada i Statuta koji se podnose Skupštini na razmatranje i prihvaćanje,
+ - brine o izvršenju usvojenog programa rada i provedbi odluka Skupštine,
+ - podnosi izvješća o radu Skupštini,
+ - upravlja imovinom Udruge,
+ - obavlja i druge poslove predviđene Statutom i Pravilima i smjernicama o radu Udruge.
 
 Članak 29.
 
@@ -277,11 +277,11 @@ VII. IMOVINA I FINANCIJSKO POSLOVANJE UDRUGE
 Članak 32.
 
 Imovinu Udruge čine:
- – novčana sredstva koja je Udruga stekla uplatom članarina, dobrovoljnim prilozima i darovima, 
- – novčana sredstva koja Udruga stekne obavljanjem djelatnosti kojim se ostvaruju ciljevi, financiranjem programa i projekata Udruge iz državnog proračuna i proračuna jedinica lokalne i područne (regionalne) samouprave te fondova i/ili iz inozemnih izvora,
- – pokretne stvari, 
- – nekretnine, 
- – druga imovinska prava.
+ - novčana sredstva koja je Udruga stekla uplatom članarina, dobrovoljnim prilozima i darovima, 
+ - novčana sredstva koja Udruga stekne obavljanjem djelatnosti kojim se ostvaruju ciljevi, financiranjem programa i projekata Udruge iz državnog proračuna i proračuna jedinica lokalne i područne (regionalne) samouprave te fondova i/ili iz inozemnih izvora,
+ - pokretne stvari, 
+ - nekretnine, 
+ - druga imovinska prava.
 
 Članak 33.
 
