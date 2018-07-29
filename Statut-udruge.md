@@ -98,6 +98,7 @@ Pravna osoba koja želi postati članom Udruge podnosi zahtjev Savjetu Udruge, k
  - sudjelovati u aktivnostima Udruge,
  - biti informirani o radu Udruge,
  - birati i biti birani u tijela Udruge.
+
 (2) Članovi Udruge imaju dužnost:
  - poštovati odluke tijela Udruge,
  - poštovati odredbe Statuta,
