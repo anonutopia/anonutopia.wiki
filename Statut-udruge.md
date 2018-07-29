@@ -3,6 +3,7 @@ Na temelju članka 13. Zakona o udrugama („Narodne novine“ broj 74/2014) sku
 XXXXXXXXXX u Zagrebu, donijela je
 
 S T A T U T
+
 UDRUGE ZA RAZVOJ I PROMICANJE NAPREDNIH SUSTAVA "ANONUTOPIA"
 
 I. OPĆE ODREDBE
