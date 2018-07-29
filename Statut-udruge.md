@@ -18,8 +18,7 @@ o načinu rješavanja unutarnjih sporova i sukoba interesa te drugim pitanjima o
 
 (1) Naziv Udruge glasi: Udruga za razvoj i promicanje naprednih sustava "Anonutopia"
 (2) Skraćeni naziv Udruge glasi: Anonutopia.
-(3) Uz naziv na hrvatskom jeziku Udruga će u pravnom prometu rabiti i 
-skraćeni naziv na engleskom jeziku, koji glasi: Anonutopia.
+(3) Uz naziv na hrvatskom jeziku Udruga će u pravnom prometu rabiti i skraćeni naziv na engleskom jeziku, koji glasi: Anonutopia.
 (4) Udruga djeluje na području Republike Hrvatske. 
 
 Članak 3.
@@ -79,7 +78,7 @@ III. ČLANSTVO U UDRUZI
 
 Članak 11.
 
-(1) Članom Udruge može postati svaka punoljetna, poslovno sposobna osoba, koja prihvaća Statut, potpiše pristupnicu te izvrši uplatu članarine za tekuću godinu. 
+(1) Članom Udruge može postati svaka punoljetna, poslovno sposobna osoba, koja prihvaća Statut, potpiše pristupnicu te izvrši uplatu članarine za tekuću godinu.
 (2) Članom Udruge mogu postati i pravne osobe. Članstvo u Udruzi one ostvaruju putem ovlaštenog predstavnika, a sukladno članku 12 ovog Statuta.
 (3) Članom Udruge može postati i maloljetna ili druga osoba bez poslovne sposobnosti ako za nju pristupnicu potpiše roditelj, staratelj ili drugi zakonski skrbnik. Takav član nema aktivno i pasivno biračko pravo dok ne stekne poslovnu sposobnost.
 (4) Članovi Udruge plaćaju godišnju članarinu u iznosu koji utvrđuje Skupština Udruge.
@@ -202,7 +201,7 @@ Savjet
 (4) Stalni sudionici u Savjetu su zaduženi za novčano poslovanje, evidenciju članstva i brigu oko ostalih organizacijskih aspekata Udruge.
 (5) Pravilnikom Udruge detaljnije se određuje način odlučivanja i rada Savjeta, a sukladno zakonu i Statutu Udruge.
 
-članak 27.
+Članak 27.
 
 (1) Stalnom sudioniku u Savjetu prestaje mandat i prije isteka vremena na koje je izabran:
  - razrješenjem od strane Skupštine,
@@ -229,8 +228,7 @@ Savjet
 (2) Sastanak Savjeta može sazvati svaki stalni sudionik u Savjetu Udruge.
 (3) Sastancima savjeta mogu prisustvovati i ostali članovi Skupštine kao zainteresirani sudionici u Savjetu.
 (4) Savjet je dužan sazvati sastanak na zahtjev svakog pojedinog člana Skupštine.
-(5) U slučaju da Savjet ne sazove sastanak u traženom roku, koji ne može biti kraći od 24 sata, sastanak može sazvati svaki pojedini član Skupštine, čime
-dobija i ovlasti djelovanja kao stalni sudionik u Savjetu, uz obavezu sazivanja Skupštine u najkraćem mogućem roku.
+(5) U slučaju da Savjet ne sazove sastanak u traženom roku, koji ne može biti kraći od 24 sata, sastanak može sazvati svaki pojedini član Skupštine, čime dobija i ovlasti djelovanja kao stalni sudionik u Savjetu, uz obavezu sazivanja Skupštine u najkraćem mogućem roku.
 
 Članak 30.
 
@@ -278,6 +276,7 @@ zastupanje Udruge do okončanja postupka likvidacije i brisanja Udruge iz Regist
 X. ZAVRŠNE ODREDBE
 
 Članak 38.
+
 Statut Udruge stupa na snagu s danom registracije Udruge pri nadležnom tijelu.
 
 U Zagrebu, XXXXXXXXXXX
