@@ -33,7 +33,7 @@ Preći ćemo osnovna područja interfejsa sa kojim se susrećete nakon izrade no
 
 ![Kriptodinar novčanik interfejs](https://s22.postimg.cc/uvskxqfmp/Capture.png)
 
-1. **Izbornik** - Ovde se nalaze bitne stranice za upravljanje Vašim novčanikom.
+1. **Meni** - Ovde se nalaze bitne stranice za upravljanje Vašim novčanikom.
 2. **QR Kod** - Ovaj kod se pokazuje korisniku koji želi da izvrši uplatu na Vaš račun. Skeniranjem koda, generiše se račun primaoca.
 3. **Adresa računa** - Ovo je Vaš broj računa, na njega se uplaćuju sva sredstva. Ovaj "ključ" možete poslati svima koji će Vam poslati tokene. Za razliku od seed-a, Vaš račun ne može biti ugrožen ako se javno objavi ovaj "ključ" odnosno adresa.
 4. **Stanje računa** - Ovde možete videti trenutno stanje svih tokena koje ovaj novčanik podržava.
@@ -41,13 +41,14 @@ Preći ćemo osnovna područja interfejsa sa kojim se susrećete nakon izrade no
 
 
 ## Vraćanje računa
-Ukoliko želite svom računu pristupiti sa drugog mesta (drugi browser ili drugi uređaj), vraćanje računa će Vam biti korisna funkcija. 
-
-![Kriptokuna Novčanik Vraćanje](https://s22.postimg.cc/m5vhwu0pd/Capture.2_PNG.png)
+Ukoliko želite svom računu pristupiti sa drugog uređaja, ili pretraživača, koristite funkciju vraćanja računa.
+![Kriptodinar novčanik vraćanje](https://i.imgur.com/xofCksO.png)
 
 * Otvorite stranicu https://novcanik.kriptodinar.com i kliknete ne dugme **Vrati**. 
 * Kako bi vratili novčanik odnosno povezali se na već postojeći novčanik s novim uređajem trebate upisati seed. Zatim kliknuti na gumb **Nastavi**.
-* Sljedeća stranica Vas traži da postavite lozinku kako bi zaštitili novčanik na novom uređaju. Nakon upisanih lozinka možete kliknuti gumb **Završi**.
+![Kriptodinar novčanik vraćanje](https://i.imgur.com/xofCksO.png)
+
+* Sledeća stranica traži da postavite lozinku kako bi zaštitili novčanik na novom uređaju. Nakon upisanih lozinka možete kliknuti dugme **Završi**.
 
 **Čestitamo, uspješno ste se spojili na Vaš Kriptokuna novčanik**  :tada:
 
