@@ -20,6 +20,7 @@ Ove riječi su ključ za ulazak u Vaš novčanik i pomoću njih se dobiva pravo 
 
 **Čestitamo, uspješno ste otvorili Vaš Kriptokuna novčanik**  :tada:
 
+
 ## Brzi pregled sučelja
 
 Na brzinu da prođemo osnovna područja početnog sučelja s kojim se surećete vjerovatno po prvi puta nakon izrade novčanika.
@@ -31,13 +32,38 @@ Na brzinu da prođemo osnovna područja početnog sučelja s kojim se surećete 
 4. **Stanje računa** - Ovdje možete vidjeti Vaše trenutno stanje svih tokena koje ovaj novčanik podržava.
 5. **Ubrazac uplate** - Pomoću ovog obrasca možete poslati tokene sa svog računa na drugi, mogućnost koju ćete sigurno često koristiti.
 
+
 ## Vraćanje računa
+Ukoliko želite svom računu pristupiti sa drugog mjesta (drugi browser ili drugi uređaj). Vraćanje računa će Vam biti korisna funkcija. 
+
+![Kriptokuna Novčanik Vraćanje](https://s22.postimg.cc/m5vhwu0pd/Capture.2_PNG.png)
+
+* Otvorite stranicu https://novcanik.kriptokuna.com i kliknete ne gumb **Vrati**. 
+* Kako bi vratili novčanik odnosno povezali se na već postojeći novčanik s novim uređajem trebate upisati seed. Zatim kliknuti na gumb **Nastavi**.
+* Sljedeća stranica Vas traži da postavite lozinku kako bi zaštitili novčanik na novom uređaju. Nakon upisanih lozinka možete kliknuti gumb **Završi**.
+
+**Čestitamo, uspješno ste se spojili na Vaš Kriptokuna novčanik**  :tada:
+
+**Napomena**: Ovdje upisane lozinke nemoraju biti jednake kao i one koje su upisane prilikom kreiranja novčanika. Moguće je imati na dva uređaja dvije različite lozinke. Svaki puta kada se vraća račun se upisuje isponova lozinka samo za taj uređaj.
+
 
 ## Slanje s računa
+Slanje sredstava na drugi račun je vrlo jednostavno i za to Vam je potrebna samo adresa primatelja. Naravno uz preduvjet da imate sredstava na računu koja možete poslati  :smile:.
+![Slanje sa Kriptokuna Novčanika](https://s22.postimg.cc/949t7erv5/Capture3.png) 
+
+**Slanje sredstava u tri koraka!**
+1. Izabrati valutu
+2. Upisati adresu primatelja i iznos
+3. Kliknuti **Izvrši plaćanje**
+
+**Napomena:** Za svaku transakciju postoji fee(provizija) koju treba platiti. U slučaju ANOTE provizija iznosi 0.3 ANO, za ostale kriptovalute je fee drukčiji u nekima čak nije fiksan neko dinamičan. Upravo zbog tog razloga šaljem 4.7 ANO a ne 5.0 ANO da se s ostatkom pokrije provizija.
+
 
 ## Uplate na račun
 
+
 ## Holding/Referral Profit
+
 
 ## Mjenjačnica
 
