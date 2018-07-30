@@ -64,12 +64,15 @@ Ukoliko želite svom računu pristupiti sa drugog uređaja, ili pretraživača, 
 ## Slanje sa računa
 Za slanje sredstava na drugi račun, potrebna Vam je samo adresa primaoca. Naravno uz preduslov da imate sredstava na računu koja možete poslati  :smile:.
 
-![Slanje sa Kriptodinar Novčanika](https://s22.postimg.cc/949t7erv5/Capture3.png) 
 
-**Slanje sredstava u tri koraka!**
+
+**Slanje sredstava u tri koraka:**
 1. Izabrati valutu
-2. Upisati adresu primaoca i iznos
-3. Kliknuti **Izvrši plaćanje**
+2. Upisati adresu primaoca 
+3. Uneti iznos
+4. Kliknuti **Izvrši plaćanje**
+
+![Slanje sa Kriptodinar Novčanika](https://i.imgur.com/5JsUYlr.png) 
 
 **Napomena:** Za svaku transakciju postoji fee(provizija) koju treba platiti. U slučaju ANOTE, provizija iznosi 0.3 ANO. Druge kriptovalute imaju fee koji funkcioniše na drugi način. Upravo zbog toga šaljem 4.7 ANO, a ne 5.0 ANO da bi se sa ostatkom pokrila provizija.
 
