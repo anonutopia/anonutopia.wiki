@@ -4,4 +4,11 @@
 
 ## Vraćanje računa
 
-##
+## Slanje s računa
+
+## Uplate na račun
+
+## Holding/Referral Profit
+
+## Mjenjačnica
+
