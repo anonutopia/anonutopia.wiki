@@ -12,7 +12,7 @@ Pojaviće Vam se ovakav ekran. Ove nasumično izabrane reči se zovu seed.
 
 ![Kriptodinar Wallet Seed](https://i.imgur.com/GoA3PGp.png) 
  
-:warning: Vrlo je **važno** da ove reči sačuvate na sigurnom mestu i da niko osim Vas nema pristup njima.:warning:
+:warning:**Važno** je da ove reči sačuvate na sigurno mesto i da niko osim Vas nema pristup njima.:warning:
 
 Ove reči su ključ za ulazak u Vaš novčanik i pomoću njih se dobija pravo upravljanja svim sredstvima unutar Vašeg novčanika. Iz tog razloga ih zapišite na papir i čuvajte ih kako god znate. Ako je seed izgubljen niko više nema pristup tom računu.
 
