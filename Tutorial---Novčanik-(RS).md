@@ -10,7 +10,7 @@ Kriptodinar novčanik je dizajniran tako da kompletan proces izrade i upravljanj
 
 Pojaviće Vam se ovakav ekran. Ove nasumično izabrane reči se zovu seed.
 
-![Kriptodinar Wallet Seed](https://i.imgur.com/mX5NOhv.png) 
+![Kriptodinar Wallet Seed](https://i.imgur.com/GoA3PGp.png) 
  
 :warning: Naročito je **važno** da ove reči sačuvate na sigurnom mestu i da niko osim Vas nema pristup njima. :warning:
 
@@ -18,7 +18,12 @@ Ove reči su ključ za ulazak u Vaš novčanik i pomoću njih se dobija pravo up
 
 * Kada ste sigurno sačuvali Vaš seed možete kliknuti na **Nastavi**.
 * Otvara Vam se nova stranica u kojoj morate upisati Vaš seed, ovo je sigurnosni korak. Nakon upisivanja seed-a kliknite na **Nastavi**.
+
+![Kriptodinar seed confirm ](https://i.imgur.com/3Ur2Gxh.png)
+
 * Sledeća stranica od Vas traži da upišete lozinku za zaštitu Vašeg novčanika. Upišite željenu lozinku u oba prostora za lozinku i kliknite na **Završi**
+
+![Kriptodinar lozinka](https://i.imgur.com/WrdDU6Z.png)
 
 **Čestitamo, uspešno ste otvorili Vaš Kriptodinar novčanik**  :tada:
 
