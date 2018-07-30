@@ -52,11 +52,13 @@ Ukoliko želite svom računu pristupiti sa drugog uređaja, ili pretraživača, 
 
 ![Kriptodinar novčanik vraćanje](https://i.imgur.com/xofCksO.png)
 
-* Sledeća stranica traži da postavite lozinku kako bi zaštitili novčanik na novom uređaju. Nakon upisanih lozinka možete kliknuti dugme **Završi**.
+* Sledeća stranica traži da postavite lozinku kako bi zaštitili novčanik na novom uređaju. Nakon upisanih lozinki možete kliknuti dugme **Završi**.
+
+![Kriptodinar vraćanje šifra](https://i.imgur.com/MVweoZk.png)
 
 **Čestitamo, uspešno ste se spojili na Vaš Kriptodinar novčanik**  :tada:
 
-**Napomena**: Ovde upisane lozinke ne moraju biti jednake poput onih upisanih prilikom kreiranja novčanika. Moguće je imati različite lozinke na više uređaja. Prilikom vraćanja novčanika, upisuje se lozinka za uređaj koji koristite.
+**Napomena**: Ovde upisane lozinke ne moraju biti  poput onih upisanih prilikom kreiranja novčanika. Moguće je imati različite lozinke na više uređaja. Prilikom vraćanja novčanika, upisuje se lozinka za uređaj koji koristite.
 
 
 ## Slanje sa računa
