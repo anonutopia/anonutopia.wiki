@@ -24,6 +24,7 @@ Ove riječi su ključ za ulazak u Vaš novčanik i pomoću njih se dobiva pravo 
 ## Brzi pregled sučelja
 
 Na brzinu da prođemo osnovna područja početnog sučelja s kojim se surećete prvi puta nakon izrade novčanika.
+
 ![Kriptokuna Novčanik Sučelje](https://s22.postimg.cc/uvskxqfmp/Capture.png)
 
 1. **Izbornik** - Ovdje možete posjetiti nekoliko bitnih stranica za upravljanje tokenima unutar novčanika
@@ -57,7 +58,7 @@ Slanje sredstava na drugi račun je vrlo jednostavno i za to Vam je potrebna sam
 2. Upisati adresu primatelja i iznos
 3. Kliknuti **Izvrši plaćanje**
 
-**Napomena:** Za svaku transakciju postoji fee (provizija) koju treba platiti. U slučaju ANOTE provizija iznosi 0.3 ANO, za ostale kriptovalute je fee drukčiji u nekima čak nije fiksan neko dinamičan. Upravo zbog tog razloga šaljem 4.7 ANO a ne 5.0 ANO da se s ostatkom pokrije provizija.
+**Napomena:** Za svaku transakciju postoji fee (provizija) koju treba platiti. U slučaju ANOTE provizija iznosi 0.3 ANO, za ostale kriptovalute je fee drukčiji u nekima čak nije fiksan neko dinamičan. Upravo zbog tog razloga u ovom primjeru mogu poslati maksimalno 4.7 ANO, a ne 5.0 ANO, da bi se s ostatkom pokrila provizija.
 
 
 ## Uplate na račun
