@@ -54,14 +54,15 @@ Ukoliko želite svom računu pristupiti sa drugog uređaja, ili pretraživača, 
 
 * Sledeća stranica traži da postavite lozinku kako bi zaštitili novčanik na novom uređaju. Nakon upisanih lozinka možete kliknuti dugme **Završi**.
 
-**Čestitamo, uspješno ste se spojili na Vaš Kriptokuna novčanik**  :tada:
+**Čestitamo, uspešno ste se spojili na Vaš Kriptodinar novčanik**  :tada:
 
-**Napomena**: Ovdje upisane lozinke nemoraju biti jednake kao i one koje su upisane prilikom kreiranja novčanika. Moguće je imati na dva uređaja dvije različite lozinke. Svaki puta kada se vraća račun se upisuje isponova lozinka samo za taj uređaj.
+**Napomena**: Ovde upisane lozinke ne moraju biti jednake poput onih upisanih prilikom kreiranja novčanika. Moguće je imati različite lozinke na više uređaja. Prilikom vraćanja novčanika, upisuje se lozinka za uređaj koji koristite.
 
 
 ## Slanje sa računa
 Za slanje sredstava na drugi račun, potrebna Vam je samo adresa primaoca. Naravno uz preduslov da imate sredstava na računu koja možete poslati  :smile:.
-![Slanje sa Kriptokuna Novčanika](https://s22.postimg.cc/949t7erv5/Capture3.png) 
+
+![Slanje sa Kriptodinar Novčanika](https://s22.postimg.cc/949t7erv5/Capture3.png) 
 
 **Slanje sredstava u tri koraka!**
 1. Izabrati valutu
