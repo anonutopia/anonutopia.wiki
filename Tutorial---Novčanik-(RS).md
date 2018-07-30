@@ -20,10 +20,6 @@ Ove reči su ključ za ulazak u Vaš novčanik i pomoću njih se dobija pravo up
 
 **Čestitamo, uspešno ste otvorili Vaš Kriptodinar novčanik**  :tada:
 
-# Kako koristiti Kriptodinar Novčanik
-
-## Kreiranje računa
-
 ## Vraćanje računa
 
 ## Slanje sa računa
