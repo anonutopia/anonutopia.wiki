@@ -1,5 +1,5 @@
 # Kako koristiti Kriptodinar Novčanik
-Kriptodinar Novčanik je dizajniran kako bi bio vrlo jednostavan za korištenje. Pripazili smo da kompletan proces izrade i upravljanja računom bude brz i jednostavan. Web interfejs za izradu i upravljanje kriptovalutama se nalazi na ovoj adresi: https://novcanik.kriptodinar.com.
+Kriptodinar Novčanik je dizajniran kako bi bio vrlo jednostavan za korišćenje. Pripazili smo da kompletan proces izrade i upravljanja računom bude brz i jednostavan. Web interfejs za izradu i upravljanje kriptovalutama se nalazi na ovoj adresi: https://novcanik.kriptodinar.com.
 
 ## Kreiranje računa
 Ukoliko ste prvi put na ovoj stranici najverovatnije želite izraditi novi novčanik u kojem ćete spremiti sve svoje ANOTA, Kriptodinar ili pak Kriptokruna tokene... Unutar jednog novčanika možete spremiti sve ove tokene kao i još nekoliko ostalih bitnijih kriptovaluta.
