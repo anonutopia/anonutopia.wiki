@@ -43,10 +43,13 @@ Preći ćemo osnovna područja interfejsa sa kojim se susrećete nakon izrade no
 ## Vraćanje računa
 Ukoliko želite svom računu pristupiti sa drugog uređaja, ili pretraživača, koristite funkciju vraćanja računa.
 
-![Kriptodinar vraćanje novčanika](https://i.imgur.com/9bJAcAz.png)
 
 * Otvorite stranicu https://novcanik.kriptodinar.com i kliknete ne dugme **Vrati**. 
-* Kako bi vratili novčanik odnosno povezali se na već postojeći novčanik s novim uređajem trebate upisati seed. Zatim kliknuti na gumb **Nastavi**.
+
+![Kriptodinar vraćanje novčanika](https://i.imgur.com/9bJAcAz.png)
+
+* Da bi ste se povezali na Vaš novčanik, upišite seed. Zatim, kliknite na dugme **Nastavi**.
+
 ![Kriptodinar novčanik vraćanje](https://i.imgur.com/xofCksO.png)
 
 * Sledeća stranica traži da postavite lozinku kako bi zaštitili novčanik na novom uređaju. Nakon upisanih lozinka možete kliknuti dugme **Završi**.
