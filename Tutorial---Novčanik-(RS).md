@@ -31,7 +31,7 @@ Ove reči su ključ za ulazak u Vaš novčanik i pomoću njih se dobija pravo up
 
 Preći ćemo osnovna područja interfejsa sa kojim se susrećete nakon izrade novčanika.
 
-![Kriptodinar novčanik interfejs](https://s22.postimg.cc/uvskxqfmp/Capture.png)
+![Kriptodinar novčanik interfejs](https://i.imgur.com/6H4hT4D.jpg)
 
 1. **Meni** - Ovde se nalaze bitne stranice za upravljanje Vašim novčanikom.
 2. **QR Kod** - Ovaj kod se pokazuje korisniku koji želi da izvrši uplatu na Vaš račun. Skeniranjem koda, generiše se račun primaoca.
