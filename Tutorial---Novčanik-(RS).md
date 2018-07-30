@@ -1,8 +1,8 @@
 # Kako koristiti Kriptodinar Novčanik
-Kriptodinar Novčanik je dizajniran kako bi bio vrlo jednostavan za korišćenje. Pripazili smo da kompletan proces izrade i upravljanja računom bude brz i jednostavan. Web interfejs za izradu i upravljanje kriptovalutama se nalazi na ovoj adresi: https://novcanik.kriptodinar.com.
+Kriptodinar novčanik je dizajniran tako da kompletan proces izrade i upravljanja računom bude brz i jednostavan. Web interfejs za izradu i upravljanje kriptovalutama se nalazi na ovoj adresi: https://novcanik.kriptodinar.com
 
 ## Kreiranje računa
-Ukoliko ste prvi put na ovoj stranici najverovatnije želite izraditi novi novčanik u kojem ćete spremiti sve svoje ANOTA, Kriptodinar ili pak Kriptokruna tokene... Unutar jednog novčanika možete spremiti sve ove tokene kao i još nekoliko ostalih bitnijih kriptovaluta.
+[Na ovoj stranici](https://novcanik.kriptodinar.com/) ćete napraviti novi novčanik u kojem ćete spremiti sve svoje ANOTA, Kriptodinar ili pak Kriptokruna tokene i još nekoliko bitnijih kriptovaluta.
 
 * Kliknite na **Novčanik** pa zatim kliknite na **Novi**.
 
@@ -12,7 +12,7 @@ Pojaviće Vam se ovakav ekran. Ove nasumično izabrane reči se zovu seed.
 
 ![Kriptodinar Wallet Seed](https://i.imgur.com/mX5NOhv.png) 
  
-:warning: Izrazito je **važno** da ove reči sačuvate na sigurnom mestu i da niko osim Vas nema pristup njima. :warning:
+:warning: Naročito je **važno** da ove reči sačuvate na sigurnom mestu i da niko osim Vas nema pristup njima. :warning:
 
 Ove reči su ključ za ulazak u Vaš novčanik i pomoću njih se dobija pravo upravljanja svim sredstvima unutar Vašeg novčanika. Iz tog razloga ih zapišite na papir i čuvajte ih kako god znate. Ako je seed izgubljen niko više nema pristup tom računu.
 
