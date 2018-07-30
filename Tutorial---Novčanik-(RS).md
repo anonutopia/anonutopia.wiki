@@ -6,9 +6,11 @@ Ukoliko ste prvi put na ovoj stranici najverovatnije želite izraditi novi novč
 
 * Kliknite na **Novčanik** pa zatim kliknite na **Novi**.
 
-![Kriptodinar Wallet Seed](https://s22.postimg.cc/v8jz3xdc1/kriptodinar.png)
+![Kriptodinar Wallet ](https://s22.postimg.cc/v8jz3xdc1/kriptodinar.png)
 
-Pojaviće Vam se ovakav ekran. Ove nasumično izabrane reči se zovu seed. 
+Pojaviće Vam se ovakav ekran. Ove nasumično izabrane reči se zovu seed.
+
+![Kriptodinar Wallet Seed](https://i.imgur.com/mX5NOhv.png) 
  
 :warning: Izrazito je **važno** da ove reči sačuvate na sigurnom mestu i da niko osim Vas nema pristup njima. :warning:
 
