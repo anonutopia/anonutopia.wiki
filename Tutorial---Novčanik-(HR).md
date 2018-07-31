@@ -8,17 +8,17 @@ Ukoliko ste prvi puta na ovoj stranici najvjerovatnije želite izraditi novi nov
 
 ![Kriptokuna Wallet Seed](https://s22.postimg.cc/52o4nskep/Capture.png)
 
-Pojavit će Vam se ovakav ekran. Ove nasumično izabrane riječi se zovu seed. 
+Pojavit će Vam se ovakav ekran. Ove nasumično izabrane riječi se zovu _seed_. 
  
 :warning: **Izrazito je važno da ove riječi pohranite na sigurno mjesto i da nitko osim Vas nema pristup njima.** :warning:
 
-Ove riječi su ključ za ulazak u Vaš novčanik i pomoću njih se dobiva pravo upravljanja svim sredstvima unutar Vašeg novčanika. Iz tog razloga si ih napišite na papir i spremite u sef, isklesajte u kamen i zakopajte ili kako Vama već odgovara samo ih čuvajte kako god znate. Ako je seed izgubljen nitko više nema pristup tom računu.
+Ove riječi su ključ za ulazak u Vaš novčanik i pomoću njih se dobiva pravo upravljanja svim sredstvima unutar Vašeg novčanika. Stoga preporučujemo da ih napišete na papir i spremite u sef, ili isklesate u kamen i zakopajte ili kako Vama već odgovara, samo ih čuvajte kako god znate. Ako je _seed_ izgubljen, nitko više nema pristup tom računu.
 
 * Kada ste sigurno pohranili Vaš seed možete kliknuti na gumb **Nastavi**.
-* Otvara Vam se nova stranica u kojoj morate upisati Vaš seed. Ovo je korak u kojem provjeravate jeste li ga kopirali i sigurno pohranili. Nakon upisivanja seeda kliknite gumb **Nastavi**.
+* Otvara Vam se nova stranica u kojoj morate upisati Vaš _seed_. Ovo je korak u kojem provjeravate jeste li ga kopirali i sigurno pohranili. Nakon upisivanja seeda kliknite gumb **Nastavi**.
 * Sljedeća stranica od Vas traži da upišete lozinku za zaštitu Vašeg novčanika. Upišite željenu lozinku u oba prostora za lozinku i kliknite gumb **Završi**
 
-**Čestitamo, uspješno ste otvorili Vaš Kriptokuna novčanik**  :tada:
+**Čestitamo, uspješno ste otvorili Vaš Kriptokuna novčanik!**  :tada:
 
 
 ## Brzi pregled sučelja
