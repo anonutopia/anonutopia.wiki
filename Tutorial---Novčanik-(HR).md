@@ -24,13 +24,13 @@ Ove riječi su ključ za ulazak u Vaš novčanik i pomoću njih se dobiva pravo 
 
 ## Brzi pregled sučelja
 
-Na brzinu da prođemo osnovna područja početnog sučelja s kojim se surećete prvi puta nakon izrade novčanika.
+Na brzinu prođimo osnovna područja početnog sučelja s kojim se surećete prvi puta nakon izrade novčanika.
 
 ![Kriptokuna Novčanik Sučelje](https://s22.postimg.cc/uvskxqfmp/Capture.png)
 
 1. **Izbornik** - Ovdje možete posjetiti nekoliko bitnih stranica za upravljanje tokenima unutar novčanika
 2. **QR Kod** - Ovaj kod možete pokazati korisniku koji Vam želi uplatiti sredstva na račun, jednostavnim skeniranjem se upisuje adresa računa.
-3. **Adresa računa** - Ovo je Vaš broj računa, na njega se uplaćuju sva sredstva. Ovaj "ključ" možete poslati svakome tko Vam želi poslati tokene. Za razliku od seeda Vaš račun ne može biti ugrožen ako se javno objavi ovaj "ključ" odnosno adresa.
+3. **Adresa računa** - Ovo je Vaš broj računa, na njega se uplaćuju sva sredstva. Ovaj niz znakova možete poslati svakome tko Vam želi poslati tokene. Za razliku od seeda Vaš račun ne može biti ugrožen ako se javno objavi ovaj "ključ" odnosno adresa.
 4. **Stanje računa** - Ovdje možete vidjeti Vaše trenutno stanje svih tokena koje ovaj novčanik podržava.
 5. **Obrazac uplate** - Pomoću ovog obrasca možete poslati tokene sa svog računa na drugi, mogućnost koju ćete sigurno često koristiti.
 
@@ -41,7 +41,7 @@ Ukoliko želite svom računu pristupiti sa drugog mjesta (drugi browser ili drug
 ![Kriptokuna Novčanik Vraćanje](https://s22.postimg.cc/m5vhwu0pd/Capture.2_PNG.png)
 
 * Otvorite stranicu https://novcanik.kriptokuna.com i kliknete na gumb **Vrati**. 
-* Kako bi vratili novčanik, odnosno povezali se na već postojeći novčanik s novim uređajem, trebate upisati seed. Zatim kliknuti na gumb **Nastavi**.
+* Kako bi vratili novčanik, odnosno povezali se na već postojeći novčanik s novim uređajem, trebate upisati _seed_. Zatim kliknuti na gumb **Nastavi**.
 * Sljedeća stranica Vas traži da postavite lozinku kako bi zaštitili novčanik na novom uređaju. Nakon upisanih lozinaka možete kliknuti gumb **Završi**.
 
 **Čestitamo, uspješno ste se spojili na Vaš Kriptokuna novčanik**  :tada:
@@ -64,11 +64,11 @@ Slanje sredstava na drugi račun je vrlo jednostavno i za to Vam je potrebna sam
 
 
 ## Uplate na račun
-Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša adresa, odnosno adresa Vašeg novčanika. Kao što ste vidjeli prije u brzom pregledu sučelja, čim otvorite web novčanik na ljevoj stranice se može kopirati adresa Vašeg novčanika koju trebate poslati onome tko Vam želi uplatiti sredstva.
+Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša adresa, odnosno adresa Vašeg novčanika. Kao što ste vidjeli prije u brzom pregledu sučelja, čim otvorite web novčanik na lijevoj stranici se može kopirati adresa Vašeg novčanika koju trebate poslati onome tko Vam želi uplatiti sredstva.
 
 ![Uplata Sredstava - Kriptokuna Novčanik](https://s22.postimg.cc/789paf2yp/Capture.png)
 
-**Napomena:** S obzirom da naši tokeni nisu na istoj platformi kao BTC ili pak ETH vaš novčanik ima više od jedne adrese. Odnosno za svaku od tih platforma po jednu adresu. Iznad QR koda se nalaze linkovi za promjenu adresa.
+**Napomena:** S obzirom da naši tokeni nisu na istoj platformi kao BTC ili pak ETH Vaš novčanik ima više od jedne adrese, tj. za svaku od tih platformi po jednu adresu. Iznad QR koda se nalaze linkovi za promjenu adresa.
 
 :warning: Tokeni sa Waves platforme (naši tokeni Anota, Kriptokuna itd.) ne smiju se slati na ETH ili BTC adresu. U slučaju da ste to napravili, izgubit ćete sve poslane tokene i ne možemo vam ih vratiti. :warning:
 
