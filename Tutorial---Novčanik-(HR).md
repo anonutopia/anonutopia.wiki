@@ -62,7 +62,13 @@ Slanje sredstava na drugi račun je vrlo jednostavno i za to Vam je potrebna sam
 
 
 ## Uplate na račun
+Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša adresa, odnosno adresa Vašeg novčanika. Kao što ste vidjeli prije u brzom pregledu sučelja, čim otvorite web novčanik na ljevoj stranice se može kopirati adresa Vašeg novčanika koju trebate poslati onome tko Vam želi uplatiti sredstva.
 
+![Uplata Sredstava - Kriptokuna Novčanik](https://s22.postimg.cc/789paf2yp/Capture.png)
+
+**Napomena:** S obzirom da naši tokeni nisu na istoj platformi kao BTC ili pak ETH vaš novčanik ima više od jedne adrese. Odnosno za svaku od tih platforma po jednu adresu. Iznad QR koda se nalaze linkovi za promjenu adresa.
+
+:warning: Tokeni sa Waves platforme (naši tokeni) se nesmiju slati na ETH ili BTC adresu, u slučaju da ste to napravili ste izgubili sve poslane tokene i nemožemo ih vratiti. :warning:
 
 ## Holding/Referral Profit
 
