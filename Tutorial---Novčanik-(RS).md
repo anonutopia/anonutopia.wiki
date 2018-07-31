@@ -78,6 +78,16 @@ Za slanje sredstava na drugi račun, potrebna Vam je samo adresa primaoca. Narav
 
 
 ## Uplata na račun
+Da bi neko uplatio sredstva na vaš račun, potrebna mu je adresa Vašeg novčanika.
+
+Kada otvorite web novčanik, na levoj strani možete naći Vašu adresu i proslediti pošiljalacu.
+
+![Uplata Sredstava - Kriptodinar Novčanik](https://s22.postimg.cc/789paf2yp/Capture.png)
+
+**Napomena:** Naši tokeni nisu na istoj platformi kao BTC ili ETH i zbog toga Vaš novčanik po jednu adresu za svaku platformu. Iznad QR koda se nalaze linkovi za promenu adresa.
+
+:warning: Tokene sa Waves platforme ne smete slati na ETH ili BTC adresu, jer u tom slučaju dolazi do njihovog trajnog gubljenja. :warning:
+
 
 ## Holding/Referral Profit
 
