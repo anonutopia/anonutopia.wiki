@@ -66,7 +66,7 @@ Za slanje sredstava na drugi račun, potrebna Vam je samo adresa primaoca. Narav
 
 
 
-**Slanje sredstava u tri koraka:**
+**Slanje sredstava u četiri koraka:**
 1. Izabrati valutu
 2. Upisati adresu primaoca 
 3. Uneti iznos
