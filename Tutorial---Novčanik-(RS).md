@@ -80,7 +80,7 @@ Za slanje sredstava na drugi račun, potrebna Vam je samo adresa primaoca. Narav
 ## Uplata na račun
 Da bi neko uplatio sredstva na vaš račun, potrebna mu je adresa Vašeg novčanika.
 
-Kada otvorite web novčanik, na levoj strani možete naći Vašu adresu i proslediti pošiljalacu.
+Kada otvorite web novčanik, na levoj strani možete naći Vašu adresu i proslediti je pošiljaocu.
 
 ![Uplata Sredstava - Kriptodinar Novčanik](https://s22.postimg.cc/789paf2yp/Capture.png)
 
