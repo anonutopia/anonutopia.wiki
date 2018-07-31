@@ -20,6 +20,7 @@ Ove riječi su ključ za ulazak u Vaš novčanik i pomoću njih se dobiva pravo 
 
 **Čestitamo, uspješno ste otvorili Vaš Kriptokuna novčanik!**  :tada:
 
+**Napomena**: Da biste mogli spremiti novčanik u vašem browseru, morate imati omogućene cookieje. Ako želite otvoriti novi novčanik na istom uređaju/browseru, morate obrisati cookije za kriptokuna.com.
 
 ## Brzi pregled sučelja
 
