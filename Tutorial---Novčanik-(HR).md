@@ -72,7 +72,15 @@ Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša ad
 
 
 ## Holding/Referral Profit
+Unutar novčanika imamo nekoliko načina zarade bilo "čuvanjem" tokena ili preporučavanjem tokena poznanicima. 
+
+**Holding**
+
+Samim Holdanjem ("Čuvanjem") ANOTA tokena ostvarujete dobit. Kada god netko kupi ANOTA token mali dio se podjeli sa postojećim korisnicima odnosno holderima u proporciji koliko ih oni imaju.
+
+**Referral**
+
+S obzirom da koristimo viralni pristup, preporuka korisnika je svakako bitna stavka. Na stranici **Profit** unutar novčanika nalazi se referral link. Ovaj link možete poslati svima koje poznajete a da su zainteresirani za kupovinu i korištenje ovih naših kriptovaluta. Vi kao preporučitelj imate pravo na 20% prihoda od ukupnog zbroj ANOTA koje je kupio Vaš referral i to ne jednom nego zauvijek.
 
 
 ## Mjenjačnica
-
