@@ -70,7 +70,6 @@ Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša ad
 
 **Napomena:** S obzirom da naši tokeni nisu na istoj platformi kao BTC ili pak ETH Vaš novčanik ima više od jedne adrese, tj. za svaku od tih platformi po jednu adresu. Iznad QR koda se nalaze linkovi za promjenu adresa.
 
-:warning: Tokeni sa Waves platforme (naši tokeni Anota, Kriptokuna itd.) ne smiju se slati na ETH ili BTC adresu. U slučaju da ste to napravili, izgubit ćete sve poslane tokene i ne možemo vam ih vratiti. :warning:
 
 ## Holding/Referral Profit
 
