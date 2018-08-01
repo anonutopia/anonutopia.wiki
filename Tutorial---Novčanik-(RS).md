@@ -86,8 +86,6 @@ Kada otvorite web novčanik, na levoj strani možete naći Vašu adresu i prosle
 
 **Napomena:** Naši tokeni nisu na istoj platformi kao BTC ili ETH i zbog toga Vaš novčanik po jednu adresu za svaku platformu. Iznad QR koda se nalaze linkovi za promenu adresa.
 
-:warning: Tokene sa Waves platforme ne smete slati na ETH ili BTC adresu, jer u tom slučaju dolazi do njihovog trajnog gubljenja. :warning:
-
 
 ## Holding/Referral Profit
 
