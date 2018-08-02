@@ -74,7 +74,7 @@ Rad Udruge je javan. Javnost rada Udruge ostvaruje se:
 
 Članak 10.
 
-Svi članovi Udruge imaju pravo na uvid u sve aktivnosti Udruge. Informacije o aktivnostima Udruge, radu Savjeta, te odlukama koje se donose na Skupštini članovi Udruge dobivaju preko izvještaja putem interneta.
+Svi članovi Udruge imaju pravo na uvid u sve aktivnosti Udruge. Informacije o aktivnostima Udruge, radu zastupnika, te odlukama koje se donose na Skupštini članovi Udruge dobivaju preko izvještaja putem interneta.
 
 
 III. ČLANSTVO U UDRUZI
@@ -91,11 +91,11 @@ III. ČLANSTVO U UDRUZI
 
 Članak 12.
 
-Pravna osoba koja želi postati članom Udruge podnosi zahtjev Savjetu Udruge, koji zahtjev iznosi na Skupštini, koja o istom donosi odluku.
+Pravna osoba koja želi postati članom Udruge podnosi zahtjev Skupštini, koja o istom donosi odluku.
 
 Članak 13.
 
-Članom Udruge se postaje upisom u popis članova koji vodi Savjet Udruge. Popis članova vodi se elektronički i obvezno sadrži podtke o osobnom imenu (nazivu) člana, OIB-u, datumu rođenja, datumu pristupanja udruzi, kategoriji članstva te datumu prestanka članstva u udruzi. Popis članova uvijek je dostupan na uvid svim članovima i nadležnim tijelima na njihov zahtjev.
+Članom Udruge se postaje upisom u popis članova koji vodi zastupnik Udruge. Popis članova vodi se elektronički i obvezno sadrži podtke o osobnom imenu (nazivu) člana, OIB-u, datumu rođenja, datumu pristupanja udruzi, kategoriji članstva te datumu prestanka članstva u udruzi. Popis članova uvijek je dostupan na uvid svim članovima i nadležnim tijelima na njihov zahtjev.
 
 Članak 14.
 
@@ -144,7 +144,7 @@ V. PREDSTAVLJANJE I ZASTUPANJE UDRUGE
 
 Članak 18.
 
-(1) Udrugu zastupaju tri stalna sudionika u Savjetu, koje odredi Skupština. 
+(1) Udrugu zastupaju tri stalna zastupnika, koje odredi Skupština. 
 
 (2) Udrugu mogu predstavljati i zastupati i druge osobe po odluci Skupštine.
 
@@ -152,9 +152,7 @@ VI. TIJELA UDRUGE
 
 Članak 19.
 
-Tijela upravljanja Udrugom su:
-– Skupština,
-– Savjet Udruge. 
+Tijelo upravljanja Udrugom je Skupština. 
 
 Skupština
 
@@ -168,11 +166,7 @@ Skupština
 
 (1) Skupština zasjeda po potrebi, a najmanje jednom u tijeku jedne kalendarske godine. 
 
-(2) Sjednice Skupštine saziva Savjet Udruge.
-
-(3) Savjet je dužan sazvati skupštinu na zahtjev svakog pojedinog člana Skupštine u roku koji treba navesti u zahtjevu.
-
-(4) U slučaju da Savjet ne sazove skupštinu u traženom roku, koji ne može biti kraći od 7 dana, Skupštinu mogu sazvati najmanje tri člana Skupštine.
+(2) Sjednice Skupštine saziva određen broj članova udruge prema Pravilima i smjernicama o radu Udruge.
 
 Članak 22.
 
@@ -190,7 +184,7 @@ Skupština Udruge:
  - donosi financijski plan i završni račun,
  - donosi i mijenja program rada,
  - donosi druge akte i odluke vezane za rad Udruge,
- - bira i razrješuje dužnosti stalne sudionike u Savjetu Udruge,
+ - bira i razrješuje dužnosti stalne zastupnike,
  - razmatra i usvaja izvješća o radu Udruge,
  - daje smjernice za rad Udruge,
  - odlučuje o osnivanju arbitražnog vijeća te mu utvrđuje zadaće,
@@ -207,69 +201,74 @@ Skupština Udruge:
 
 Članak 25.
 
-(1) Maloljetne osobe i punoljetne osobe lišene poslovne sposobnosti mogu sudjelovati u radu Skupštine sa svojim prijedlozima i reakcijama na prijedloge drugih, ali nemaju status članova skupštine ni pravo odlučivanja na Skupštini niti mogućnost da budu birani za stalne sudionike u Savjetu Udruge. 
+(1) Maloljetne osobe i punoljetne osobe lišene poslovne sposobnosti mogu sudjelovati u radu Skupštine sa svojim prijedlozima i reakcijama na prijedloge drugih, ali nemaju status članova skupštine ni pravo odlučivanja na Skupštini niti mogućnost da budu birani za zastupnike. 
 
 (2) U slučaju isteka mandata tijelima Udruge Skupštinu saziva zadnja osoba za zastupanje upisana u Registar udruga ili dva člana Udruge, koji su upisani u popis članova prije isteka mandata tijelima udruge.
 
-Savjet
+Zastupnici Udruge
 
 Članak 26.
 
-(1) Savjet je izvršno tijelo Udruge i najviše tijelo upravljanja između dva zasjedanja Skupštine. 
+(1) Zastupnici Udruge izvršavaju odluke Skupštine između dva zasjedanja te predstavljaju Udrugu. 
 
-(2) Skupština Udruge bira 5 stalnih sudionika u Savjetu Udruge na mandat od godinu dana.
+(2) Stalne zastupnike bira se među članovima Skupštine.
 
-(3) Stalne sudionike u Savjetu bira se među članovima Skupštine.
+(3) Zastupnici mogu biti:
+    - stalni zastupnici;
+    - privremeni zastupnici.
+ 
+(4) Skupština Udruge bira 3 stalna zastupnika na mandat od godinu dana.
 
-(4) Stalni sudionici u Savjetu su zaduženi za novčano poslovanje, evidenciju članstva i brigu oko ostalih organizacijskih aspekata Udruge.
+(5) Skupština može izabrati privremenog zastupnika za izvršavanje određene odluke.
 
-(5) Pravilnikom Udruge detaljnije se određuje način odlučivanja i rada Savjeta, a sukladno zakonu i Statutu Udruge.
+(6) Mandat privremenom zastupniku traje do izvršenja odluke Skupštine i podnošenja izvještaja. 
+
+(7) Pravilnikom Udruge detaljnije se određuje način djelovanja zastupnika, a sukladno zakonu i Statutu Udruge.
 
 Članak 27.
 
-(1) Stalnom sudioniku u Savjetu prestaje mandat i prije isteka vremena na koje je izabran:
+(1) Stalnom zastupniku prestaje mandat i prije isteka vremena na koje je izabran:
  - razrješenjem od strane Skupštine,
  - na osobni zahtjev,
  - smrću.
 
-(2) Skupština Udruge može razriješiti dužnosti stalnog sudionika u Savjetu ili Savjet u cjelini ukoliko stalni sudionik u Savjetu ili Savjet u cjelini ne obavljaju dužnosti u skladu s ovim statutom ili štete ugledu Udruge.
+(2) Skupština Udruge može razriješiti dužnosti stalnog zastupnika ukoliko stalni zastupnik ne obavljaja dužnosti u skladu sa Statutom ili šteti ugledu Udruge.
 
-(3) Ukoliko razrješava sve stalne sudionike u Savjetu, Skupština tada bira nove stalne sudionike u Savjetu s punim mandatom, a ukoliko razrješava pojedine stalne sudionike u Savjetu, Skupština bira nove stalne sudionike u Savjetu na vrijeme do isteka mandata u čiji su sastav birani.
+(3) Ukoliko razrješava sve stalne zastupnike, Skupština tada bira nove stalne zastupnike s punim mandatom, a ukoliko razrješava pojedine stalne zastupnike, Skupština bira nove stalne zastupnike na vrijeme do isteka mandata u čiji su sastav birani.
 
 Članak 28.
 
-(1) Savjet Udruge obavlja izvršne funkcije i druge funkcije određene ovim Statutom.
+(1) Stalni zastupnici obavljaju izvršne funkcije i druge funkcije određene ovim Statutom.
 
-(2) Savjet:
- - saziva Skupštinu Udruge,
- - organizira i rukovodi poslovanjem Udruge,
- - utvrđuje prijedlog programa djelatnosti i planove rada i Statuta koji se podnose Skupštini na razmatranje i prihvaćanje,
- - brine o izvršenju usvojenog programa rada i provedbi odluka Skupštine,
- - podnosi izvješća o radu Skupštini,
- - upravlja imovinom Udruge,
- - obavlja i druge poslove predviđene Statutom i Pravilima i smjernicama o radu Udruge.
+(2) Stalni zastupnici:
+ - sazivaju Skupštinu Udruge,
+ - organiziraju i rukovode poslovanjem Udruge,
+ - utvrđuju prijedlog programa djelatnosti i planove rada i Statuta koji se podnose Skupštini na razmatranje i prihvaćanje,
+ - brinu o izvršenju usvojenog programa rada i provedbi odluka Skupštine,
+ - podnose izvješća o radu Skupštini,
+ - upravljaju imovinom Udruge,
+ - obavljaju i druge poslove predviđene Statutom i Pravilima i smjernicama o radu Udruge.
 
 Članak 29.
 
-(1) Sastanci Savjeta se održavaju prema potrebi, a najmanje jednom u 3 mjeseca.
+(1) Privremenim zastupnicima prestaje mandat:
+ - razrješenjem od strane Skupštine,
+ - na osobni zahtjev,
+ - smrću.
 
-(2) Sastanak Savjeta može sazvati svaki stalni sudionik u Savjetu Udruge.
+(2) Skupština redovno razrješava privremenog zastupnika nakon izvršavanja odluke za koju je izabran te podnošenja izvještaja. 
 
-(3) Sastancima savjeta mogu prisustvovati i ostali članovi Skupštine kao zainteresirani sudionici u Savjetu.
-
-(4) Savjet je dužan sazvati sastanak na zahtjev svakog pojedinog člana Skupštine.
-
-(5) U slučaju da Savjet ne sazove sastanak u traženom roku, koji ne može biti kraći od 24 sata, sastanak može sazvati svaki pojedini član Skupštine, čime dobija i ovlasti djelovanja kao stalni sudionik u Savjetu, uz obavezu sazivanja Skupštine u najkraćem mogućem roku.
+(3) Skupština može izvanredno razriješiti privremenog zastupnika ukoliko ne obavljaja dužnosti u skladu s odlukom Skupštine i sa Statutom ili šteti ugledu Udruge.
 
 Članak 30.
 
-(1) Odluke na sastancima Savjeta donose se relativnom većinom glasova svih prisutnih pri čemu se kod donošenja odluka teži konsenzusu.
+(1) Privremeni zastupnik obavlja izvršne funkcije i druge funkcije određene odlukom Skupštine.
 
-(2) Pravilima i smjernicama o radu Udruge detaljnije se određuje način odlučivanja i rada Savjeta.
+(2) Privremeni zastupnici mogu zastupati Udrugu isključivo vezano uz odluku Skupštine za koju su izabrani, a sukladno Statutu i Pravilima i smjernicama za rad Udruge.
 
 Članak 31.
 
-Za svoj je rad Savjet odgovoran Skupštini. Savjet na svakoj sjednici Skupštine podnosi Skupštini izvješće o svom radu. 
+Za svoj su rad zastupnici odgovorni Skupštini te na svakoj sjednici Skupštine podnose Skupštini izvješće o svom radu. 
 
 
 VII. IMOVINA I FINANCIJSKO POSLOVANJE UDRUGE
@@ -285,7 +284,7 @@ Imovinu Udruge čine:
 
 Članak 33.
 
-Raspodjela ukupnih sredstava vrši se financijskim planom Udruge sukladno godišnjem programu. Naredbodavac za izvršenje financijskog plana je Savjet Udruge.
+Raspodjela ukupnih sredstava vrši se financijskim planom Udruge sukladno godišnjem programu. Naredbodavac za izvršenje financijskog plana su tri.
 
 Članak 34.
 Knjigovodstveno-financijsko poslovanje Udruge vodi se u skladu sa zakonskim i podzakonskim propisima RH.
