@@ -29,12 +29,15 @@ o načinu rješavanja unutarnjih sporova i sukoba interesa te drugim pitanjima o
 Udruga za razvoj i promicanje naprednih sustava "Anonutopia" je udruga koja se kao neprofitna pravna osoba upisuje se u Registar udruga koji vodi Gradski ured za opću upravu.
 
 Članak 4.
+
 Sjedište Udruge je u Zagrebu, XXXXXXXXXXXXXXXX.
 
 Članak 5.
+
 Udruga posjeduje pečat. Pečat Udruge je okruglog oblika, promjera 3cm. Uz obod je ispisan naziv Udruge, a u sredini je znak Udruge.
 
 Članak 6.
+
 Udruga ima znak. XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 
@@ -69,8 +72,8 @@ Ciljevi Udruge su:
 Članak 9.
 
 Rad Udruge je javan. Javnost rada Udruge ostvaruje se:
-– pravodobnim i transparentnim izvještavanjem o radu Udruge i značajnim događajima, pisanim izvješćima, na posebnim skupovima ili na drugi prikladan način;
-– javnim priopćavanjem.
+ - pravodobnim i transparentnim izvještavanjem o radu Udruge i značajnim događajima, pisanim izvješćima, na posebnim skupovima ili na drugi prikladan način;
+ - javnim priopćavanjem.
 
 Članak 10.
 
