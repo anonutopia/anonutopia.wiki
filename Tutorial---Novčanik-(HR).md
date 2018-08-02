@@ -92,6 +92,6 @@ Vi kao preporučitelj imate pravo na 20% prihoda od ukupnog zbroja Anota koje je
 Postupak preporuke je jednostavan:
  - kopirate **referral link** iz elementa i pošaljete ga onima kojima preporučujete, ili podijelite na društvenim mrežama. 
 
-Ovaj će link dovesti Vašu publiku na naslovnicu stranice kriptokuna.com. No referral program radi i ako želite nekome preporučiti bilo koju od naših stranica ili sam novčanik. Tada samo na link koji želite podijeliti trebate dopisati: **?r=VašaAdresaNovčanika**, npr.: https://novcanik.kriptokuna.com/?r=3PDb1ULFjazuzPeWkF2vqd1nomKh4ctq9y2 (naravno, ne zaboravite staviti adresu Vašeg novčanika! :smile:)
+Ovaj će link dovesti Vašu publiku na naslovnicu stranice kriptokuna.com. No referral program radi i ako želite nekome preporučiti bilo koju od naših stranica ili sam novčanik. Tada samo na link koji želite podijeliti trebate dopisati: **?r=AdresaVašegNovčanika**, npr.: https://novcanik.kriptokuna.com/?r=3PDssdfsdfsdfkF2G98d38Dagsss (naravno, ne zaboravite staviti adresu _Vašeg_ novčanika! :smile:)
 
 ## Mjenjačnica
