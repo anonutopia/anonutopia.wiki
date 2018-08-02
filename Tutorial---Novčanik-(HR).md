@@ -24,7 +24,7 @@ Ove riječi su ključ za ulazak u Vaš novčanik i pomoću njih se dobiva pravo 
 
 ## Brzi pregled sučelja
 
-Na brzinu prođimo osnovna područja početnog sučelja s kojim se surećete prvi puta nakon izrade novčanika.
+Na brzinu prođimo osnovne elemente početnog sučelja s kojim se surećete prvi puta nakon izrade novčanika.
 
 ![Kriptokuna Novčanik Sučelje](https://s22.postimg.cc/uvskxqfmp/Capture.png)
 
@@ -71,16 +71,27 @@ Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša ad
 **Napomena:** S obzirom da naši tokeni nisu na istoj platformi kao BTC ili pak ETH Vaš novčanik ima više od jedne adrese, tj. za svaku od tih platformi po jednu adresu. Iznad QR koda se nalaze linkovi za promjenu adresa.
 
 
-## Holding/Referral Profit
-Unutar novčanika imamo nekoliko načina zarade bilo "čuvanjem" tokena ili preporučavanjem tokena poznanicima. 
+## Profit
+Anota token je dizajniran tako da omogućuje različite načine zarade, bilo čuvanjem tokena ili preporučivanjem naših stranica i novčanika poznanicima. 
 
-**Holding**
+U izborniku "Profit" u Vašem novčaniku vidite sljedeće elemente:
+1. **ANOTE Zarada** - Ovdje vam se prikazuje zarada od čuvanja Anota i referrala.
+2. **Referral Program** - Ovdje možete jednostavno kopirati Vaš referral link.
+3. **Isplate** - Ovdje možete isplatiti profit u Vaš novčanik. 
 
-Samim Holdanjem ("Čuvanjem") ANOTA tokena ostvarujete dobit. Kada god netko kupi ANOTA token mali dio se podjeli sa postojećim korisnicima odnosno holderima u proporciji koliko ih oni imaju.
+**Holding zarada**
 
-**Referral**
+Samim čuvanjem ("holdanjem") Anote ostvarujete dobit. Kada god netko kupi Anota tokene, mali dio od iznosa kupnje se podjeli sa postojećim korisnicima ("holderima"), razmjerno količini Anota koje čuvaju, u valuti u kojoj je kupnja provedena.
 
-S obzirom da koristimo viralni pristup, preporuka korisnika je svakako bitna stavka. Na stranici **Profit** unutar novčanika nalazi se referral link. Ovaj link možete poslati svima koje poznajete a da su zainteresirani za kupovinu i korištenje ovih naših kriptovaluta. Vi kao preporučitelj imate pravo na 20% prihoda od ukupnog zbroj ANOTA koje je kupio Vaš referral i to ne jednom nego zauvijek.
+**Referral zarada**
 
+S obzirom da koristimo viralni pristup, preporuka korisnika nam je svakako bitna stavka, koja zaslužuje adekvatnu nagradu. Program preporuke ("referral") omogućuje vam da zarađujete dijeljenjem vašeg referral linka svima koji bi mogli biti zainteresirani za djelovanje Anonutopije, kupovinu i korištenje naših kriptovaluta te ostalih proizvoda. 
+
+Vi kao preporučitelj imate pravo na 20% prihoda od ukupnog zbroja Anota koje je kupio Vaš referral, tj. osoba kojoj ste preporučili, i to ne jednokratno, nego zauvijek! Vaša zarada od preporuka prikazuje se u elementu ANOTE Zarada, u valuti u kojoj je kupnja provedena. 
+
+Postupak preporuke je jednostavan:
+ - kopirate **referral link** iz elementa i pošaljete ga onima kojima preporučujete, ili podijelite na društvenim mrežama. 
+
+Ovaj će link dovesti Vašu publiku na naslovnicu stranice kriptokuna.com. No referral program radi i ako želite nekome preporučiti bilo koju od naših stranica ili sam novčanik. Tada samo na link koji želite podijeliti trebate dopisati: **?r=VašaAdresaNovčanika**, npr.: https://novcanik.kriptokuna.com/?r=3PDb1ULFjazuzPeWkF2vqd1nomKh4ctq9y2 (naravno, ne zaboravite staviti adresu Vašeg novčanika! :smile:)
 
 ## Mjenjačnica
