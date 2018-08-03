@@ -89,4 +89,27 @@ Kada otvorite web novčanik, na levoj strani možete naći Vašu adresu i prosle
 
 ## Holding/Referral Profit
 
+Anota token je dizajniran tako da omogućuje različite načine zarade, bilo čuvanjem tokena ili preporučivanjem naših stranica i novčanika poznanicima. 
+
+U meniju ["Profit"](https://novcanik.kriptodinar.com/profit/) u Vašem novčaniku vidite sledeće elemente:
+1. **ANOTE Zarada** - Ovde Vam se prikazuje zarada od čuvanja Anota i referala.
+2. **Referral Program** - Ovde možete kopirati Vaš referral link koji pritom prosleđujete dalje.
+3. **Isplate** - Ovde možete isplatiti profit u Vaš novčanik. 
+
+**Holding zarada**
+
+Samim čuvanjem Anote ostvarujete dobit. Kada su ANOTE tokeni kupljeni, deo od iznosa kupovine deli se sa postojećim korisnicima ("holderima"), srazmerno količini ANOTE tokena koje čuvaju, u valuti u kojoj je kupovina sprovedena.
+
+**Referral zarada**
+
+Sa obzirom na korišćenje viralnog pristupa, preporuka korisnika nam je bitna stavka, koja zaslužuje adekvatnu nagradu. Program preporuke ("referral") omogućuje vam da zarađujete deljenjem Vašeg referral linka svima koji su zaintresovani za Anonutopiju, kupovinu i korištenje naših kriptovaluta i ostalih proizvoda. 
+
+Vi kao preporučitelj imate pravo na 20% prihoda od ukupnog broja ANOTE tokena koje je kupio Vaš referral, tj. osoba kojoj ste prosledili Vaš referral link i to ne jednokratno, nego zauvek! Vaša zarada od preporuka prikazuje se u elementu "ANOTE Zarada", u valuti u kojoj je kupnja provedena. 
+
+Postupak preporuke je jednostavan:
+ - Kopirajte **referral link** iz elementa i pošaljite ga osobama koje bi mogao interesovati rad Anonutopije, ili ga jednostavno podelite na društvenim mrežama.
+
+Ovaj će link dovesti Vašu publiku na naslovnicu stranice https://kriptodinar.com. Referral program radi i ako želite nekome preporučiti bilo koju od naših stranica ili sam novčanik. Tada samo na link koji želite podeliti treba dodati: **?r=AdresaVašegNovčanika**, npr.: https://novcanik.kriptodinar.com/?r=3PDssdfsdfsdfkF2G98d38Dagsss (naravno, ne zaboravite staviti adresu _Vašeg_ novčanika! :smile:)
+
+
 ## Menjačnica
