@@ -54,6 +54,7 @@ Ciljevi Udruge su:
  - promovirati informacijsku pismenost; 
 
 Članak 8.
+
 Područja djelatnosti Udruge su:
  - Demokratska politička kultura: obrazovanje za demokratsko građanstvo, promicanje nenasilja i izgradnja mira, prevencija nasilja, promicanje društvene solidarnosti, interkulturalni dijalog, promicanje dobrog upravljanja, suzbijanje korupcije, poticanje participativne demokracije/sudjelovanja građana u odlučivanju, praćenje javnih politika i javno zagovaranje, razvoj lokalne zajednice, javno informiranje i mediji, ostale djelatnosti iz područja demokratske političke kulture
  - Gospodarstvo: dioničarske udruge, inovatorstvo, socijalno poduzetništvo, energetika, trgovina, ostale djelatnosti iz područja gospodarstva
@@ -67,7 +68,7 @@ Područja djelatnosti Udruge su:
 
 Članak 9.
 
-(1) Djelatnosti Udruge su:
+Djelatnosti Udruge su:
 - razvijanje informatičkih alata i infrastrukture temeljene na blockchain tehnologiji;
 - pružanje korisničke podrške za razvijene alate i sustave članovima i široj publici;
 - podrška izvanjskim projektima srodnima ciljevima Udruge te suradnja sa srodnim udrugama u zemlji i inozemstvu;
@@ -189,7 +190,7 @@ Tijelo upravljanja Udrugom je Skupština.
 
 (1) Skupština Udruge najviše je tijelo upravljanja.
 
-(2) Skupštinu čine svi članovi udruge izuzev onih iz članka 11. stavka 3. te onih iz stavka 3. ovog članka.
+(2) Skupštinu čine svi članovi udruge izuzev onih iz članka 13. stavaka 2 i 3 ovog Statuta.
 
 Članak 25.
 
@@ -230,7 +231,7 @@ Skupština Udruge:
 
 Članak 29.
 
-(1) Maloljetne osobe i punoljetne osobe lišene poslovne sposobnosti mogu sudjelovati u radu Skupštine sa svojim prijedlozima i reakcijama na prijedloge drugih, ali nemaju status članova skupštine ni pravo odlučivanja na Skupštini niti mogućnost da budu birani za zastupnike. 
+(1) Pridruženi članovi mogu sudjelovati u radu Skupštine sa svojim prijedlozima i reakcijama na prijedloge drugih, ali nemaju status članova Skupštine ni pravo odlučivanja na Skupštini niti mogućnost da budu birani za zastupnike. 
 
 (2) U slučaju isteka mandata tijelima Udruge Skupštinu saziva zadnja osoba za zastupanje upisana u Registar udruga ili dva člana Udruge, koji su upisani u popis članova prije isteka mandata tijelima udruge.
 
@@ -316,9 +317,11 @@ Imovinu Udruge čine:
 Raspodjela ukupnih sredstava vrši se financijskim planom Udruge sukladno godišnjem programu. Naredbodavac za izvršenje financijskog plana su tri.
 
 Članak 38.
+
 Knjigovodstveno-financijsko poslovanje Udruge vodi se u skladu sa zakonskim i podzakonskim propisima RH.
 
 Članak 39.
+
 Udruga može stjecati pokretnu i nepokretnu imovinu. Skupština odlučuje o stjecanju, prodaji, prijenosu na drugu pravnu osobu ili davanju u zakup nepokretne i pokretne imovine.
 
 
@@ -329,6 +332,7 @@ VIII. PRESTANAK RADA UDRUGE
 Udruga prestaje s radom odlukom Skupštine ili iz razloga predviđenih zakonom. U slučaju prestanka postojanja Udruge preostala imovina će pripasti srodnoj organizaciji po izboru Skupštine ili likvidatora Udruge, u slučaju da se Skupština nije sazvala u za to zakonom predviđenom roku. 
 
 Članak 41.
+
 Likvidatora Udruge imenuje i opoziva Skupština. Likvidator zastupa Udrugu u postupku likvidacije te se otvaranjem likvidacijskog postupka upisuje u Registar udruga kao osoba ovlaštena za zastupanje Udruge do okončanja postupka likvidacije i brisanja Udruge iz Registra udruga.
 
 
