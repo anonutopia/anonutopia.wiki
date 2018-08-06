@@ -54,6 +54,18 @@ Ciljevi Udruge su:
  - promovirati informacijsku pismenost; 
 
 Članak 8.
+Područja djelatnosti Udruge su:
+ - Demokratska politička kultura: obrazovanje za demokratsko građanstvo, promicanje nenasilja i izgradnja mira, prevencija nasilja, promicanje društvene solidarnosti, interkulturalni dijalog, promicanje dobrog upravljanja, suzbijanje korupcije, poticanje participativne demokracije/sudjelovanja građana u odlučivanju, praćenje javnih politika i javno zagovaranje, razvoj lokalne zajednice, javno informiranje i mediji, ostale djelatnosti iz područja demokratske političke kulture
+ - Gospodarstvo: dioničarske udruge, inovatorstvo, socijalno poduzetništvo, energetika, trgovina, ostale djelatnosti iz područja gospodarstva
+ - Kultura i umjetnost: kulturna baština, književno-nakladnička djelatnost, audiovizualna djelatnost, medijska kultura, ostale djelatnosti iz područja kulture i umjetnosti
+ - Ljudska prava: pravo na pristup informacijama, pravo na zaštitu osobnih podatka, suzbijanje i zaštita od diskriminacije, zaštita prava potrošača, ostale djelatnosti iz područja ostvarivanja i zaštite ljudskih prava
+ - Međunarodna suradnja: razvojna suradnja, ostale djelatnosti iz područja međunarodne suradnje
+ - Obrazovanje, znanost i istraživanje: odgoj i obrazovanje, znanost, stručni rad i istraživanje, ostale djelatnosti iz područja obrazovanja, znanosti i istraživanja
+ - Održivi razvoj: održivi gospodarski razvoj, ostale djelatnosti iz područja održivog razvoja
+ - Socijalna djelatnost: socijalna pomoć i podrška, socijalne usluge
+ - Tehnička kultura: informatika i računalstvo, komunikacijska tehnika, inovatorstvo, cjeloživotno obrazovanje u tehničkoj kulturi, organiziranje i razvijanje tehničke kulture, ostale djelatnosti iz područja tehničke kulture
+
+Članak 9.
 
 (1) Djelatnosti Udruge su:
 - razvijanje informatičkih alata i infrastrukture temeljene na blockchain tehnologiji;
@@ -67,54 +79,67 @@ Ciljevi Udruge su:
 - skrb o pravima i interesima članova udruge pred domaćim i međunarodnim institucijama;
 - razvijanje kulture dijaloga, direktno-demokratskih načina rasprave i odlučivanja te inter- i transdisciplinarnih pristupa znanstvenom istraživanju; 
 
-(2) Za ostvarenje svojih ciljeva Udruga može osnovati gospodarske subjekte koji će obavljati gospodarsku djelatnost. 
-
-Članak 9.
+Članak 10.
 
 Rad Udruge je javan. Javnost rada Udruge ostvaruje se:
  - pravodobnim i transparentnim izvještavanjem o radu Udruge i značajnim događajima, pisanim izvješćima, na posebnim skupovima ili na drugi prikladan način;
  - javnim priopćavanjem.
 
-Članak 10.
+Članak 11.
 
 Svi članovi Udruge imaju pravo na uvid u sve aktivnosti Udruge. Informacije o aktivnostima Udruge, radu zastupnika, te odlukama koje se donose na Skupštini članovi Udruge dobivaju preko izvještaja putem interneta.
 
 
 III. ČLANSTVO U UDRUZI
 
-Članak 11.
-
-(1) Članom Udruge može postati svaka punoljetna, poslovno sposobna osoba, koja prihvaća Statut, potpiše pristupnicu te izvrši uplatu članarine za tekuću godinu.
-
-(2) Članom Udruge mogu postati i pravne osobe. Članstvo u Udruzi one ostvaruju putem ovlaštenog predstavnika, a sukladno članku 12 ovog Statuta.
-
-(3) Članom Udruge može postati i maloljetna ili druga osoba bez poslovne sposobnosti ako za nju pristupnicu potpiše roditelj, staratelj ili drugi zakonski skrbnik. Takav član nema aktivno i pasivno biračko pravo dok ne stekne poslovnu sposobnost.
-
-(4) Članovi Udruge plaćaju godišnju članarinu u iznosu koji utvrđuje Skupština Udruge.
-
 Članak 12.
 
-Pravna osoba koja želi postati članom Udruge podnosi zahtjev Skupštini, koja o istom donosi odluku.
+Članovi Udruge mogu biti:
+- redovni;
+- pridruženi;
+- počasni. 
 
 Članak 13.
 
-Članom Udruge se postaje upisom u popis članova koji vodi zastupnik Udruge. Popis članova vodi se elektronički i obvezno sadrži podtke o osobnom imenu (nazivu) člana, OIB-u, datumu rođenja, datumu pristupanja udruzi, kategoriji članstva te datumu prestanka članstva u udruzi. Popis članova uvijek je dostupan na uvid svim članovima i nadležnim tijelima na njihov zahtjev.
+(1) Redovnim članom Udruge može postati svaka punoljetna, poslovno sposobna osoba, koja prihvaća Statut, potpiše pristupnicu te izvrši uplatu članarine za tekuću godinu.
+
+(2) Pridruženim članom Udruge mogu postati i pravne osobe. Članstvo u Udruzi one ostvaruju putem ovlaštenog predstavnika, a sukladno članku 14 ovog Statuta.
+
+(3) Pridruženim članom Udruge može postati i maloljetna ili druga osoba bez poslovne sposobnosti ako za nju pristupnicu potpiše roditelj, staratelj ili drugi zakonski skrbnik. 
+
+(4) Redovni i pridruženi članovi Udruge plaćaju godišnju članarinu u iznosu koji utvrđuje Skupština Udruge.
 
 Članak 14.
 
-(1) Članovi Udruge imaju pravo:
+Pravna osoba koja želi postati članom Udruge podnosi zahtjev Skupštini, koja o istom donosi odluku.
+
+Članak 15.
+
+Članom Udruge se postaje upisom u popis članova koji vodi zastupnik Udruge. Popis članova vodi se elektronički i obvezno sadrži podtke o osobnom imenu (nazivu) člana, OIB-u, datumu rođenja, datumu pristupanja udruzi, kategoriji članstva te datumu prestanka članstva u udruzi. Popis članova uvijek je dostupan na uvid svim članovima i nadležnim tijelima na njihov zahtjev.
+
+Članak 16.
+
+(1) Redovni članovi Udruge imaju pravo:
  - sudjelovati u odlučivanju o djelatnostima Udruge,
  - sudjelovati u aktivnostima Udruge,
  - biti informirani o radu Udruge,
  - birati i biti birani u tijela Udruge.
 
-(2) Članovi Udruge imaju dužnost:
+(2) Redovni članovi Udruge imaju dužnost:
  - poštovati odluke tijela Udruge,
  - poštovati odredbe Statuta,
  - čuvati i podizati ugled Udruge,
  - čuvati materijalna dobra i izvršavati preuzete obveze.
 
-Članak 15.
+Članak 17. 
+
+Pridruženi članovi Udruge imaju sva prava i dužnosti kao i redovni članovi, osim prava da biraju i budu birani u tijela Udruge te prava sudjelovanja u odlučivanju o djelatnostima Udruge. 
+
+Članak 18. 
+
+Počasni član Udruge može biti fizička ili pravna osoba koja svojim radom i djelom doprinosi ili je doprinijela unapređenju rada, djelovanja i promocije Udruge ili djelatnostima sukladnim ciljevima Udruge. Počasnim članom mogu biti i inozemne osobe ili organizacije ako ispunjavaju uvjete iz prethodnog stavka. Odluku o dodjeli počasnog članstva  donosi Skupština Udruge na prijedlog člana ili članova Skupštine. 
+
+Članak 19.
 
 Članstvo u Udruzi prestaje:
  - dobrovoljnim otkazivanjem članstva,
@@ -122,7 +147,7 @@ Pravna osoba koja želi postati članom Udruge podnosi zahtjev Skupštini, koja 
  - isključenjem,
  - smrću.
 
-Članak 16.
+Članak 20.
 
 (1) Člana se može isključiti :
  - ako svojim djelovanjem i ponašanjem šteti ugledu i djelatnostima Udruge,
@@ -132,7 +157,7 @@ Pravna osoba koja želi postati članom Udruge podnosi zahtjev Skupštini, koja 
 
 (3) Član se briše iz Registra članova bez posebne odluke ukoliko do kraja godine ne plati članarinu za tekuću godinu.
 
-Članak 17.
+Članak 21.
 
 (1) Spor/sukob interesa u Udruzi postoji ukoliko se radi o pravima i interesima članova Udruge kojima članovi mogu slobodno raspolagati a koji utječe na rad Udruge u cjelini odnosno ako se ona odnose na pitanja od zajedničkog interesa na sve članove. 
 
@@ -145,39 +170,40 @@ Pravna osoba koja želi postati članom Udruge podnosi zahtjev Skupštini, koja 
 
 V. PREDSTAVLJANJE I ZASTUPANJE UDRUGE
 
-Članak 18.
+Članak 22.
 
 (1) Udrugu zastupaju tri stalna zastupnika, koje odredi Skupština. 
 
 (2) Udrugu mogu predstavljati i zastupati i druge osobe po odluci Skupštine.
 
+
 VI. TIJELA UDRUGE
 
-Članak 19.
+Članak 23.
 
 Tijelo upravljanja Udrugom je Skupština. 
 
-Skupština
+**Skupština**
 
-Članak 20.
+Članak 24.
 
 (1) Skupština Udruge najviše je tijelo upravljanja.
 
 (2) Skupštinu čine svi članovi udruge izuzev onih iz članka 11. stavka 3. te onih iz stavka 3. ovog članka.
 
-Članak 21.
+Članak 25.
 
 (1) Skupština zasjeda po potrebi, a najmanje jednom u tijeku jedne kalendarske godine. 
 
 (2) Sjednice Skupštine saziva određen broj članova udruge prema Pravilima i smjernicama o radu Udruge.
 
-Članak 22.
+Članak 26.
 
 (1) Sjednicu Skupštine vode moderatori Skupštine na prijedlog Savjeta Udruge ili bilo kojeg člana, a koje potvrđuje Skupština. 
 
 (2) O radu sjednice Skupštine vodi se zapisnik, koji se trajno čuva u arhivi Udruge.
 .
-Članak 23.
+Članak 27.
 
 Skupština Udruge:
  - odlučuje o sazivanju redovne Skupštine Udruge,
@@ -196,21 +222,21 @@ Skupština Udruge:
  - tumači Statut, Pravila i smjernice o radu te ostale dokumente Udruge,
  - obavlja i druge poslove određene zakonom ili Statutom. 
 
-Članak 24.
+Članak 28.
 
 (1) Odluke na skupštini donose se relativnom većinom glasova svih prisutnih članova Skupštine pri čemu se kod donošenja odluka teži konsenzusu.
 
 (2) Pravilima i smjernicama o radu Udruge detaljnije se određuje način odlučivanja i rada Skupštine.
 
-Članak 25.
+Članak 29.
 
 (1) Maloljetne osobe i punoljetne osobe lišene poslovne sposobnosti mogu sudjelovati u radu Skupštine sa svojim prijedlozima i reakcijama na prijedloge drugih, ali nemaju status članova skupštine ni pravo odlučivanja na Skupštini niti mogućnost da budu birani za zastupnike. 
 
 (2) U slučaju isteka mandata tijelima Udruge Skupštinu saziva zadnja osoba za zastupanje upisana u Registar udruga ili dva člana Udruge, koji su upisani u popis članova prije isteka mandata tijelima udruge.
 
-Zastupnici Udruge
+**Zastupnici Udruge**
 
-Članak 26.
+Članak 30.
 
 (1) Zastupnici Udruge izvršavaju odluke Skupštine između dva zasjedanja te predstavljaju Udrugu. 
 
@@ -228,7 +254,7 @@ Zastupnici Udruge
 
 (7) Pravilnikom Udruge detaljnije se određuje način djelovanja zastupnika, a sukladno zakonu i Statutu Udruge.
 
-Članak 27.
+Članak 31.
 
 (1) Stalnom zastupniku prestaje mandat i prije isteka vremena na koje je izabran:
  - razrješenjem od strane Skupštine,
@@ -239,7 +265,7 @@ Zastupnici Udruge
 
 (3) Ukoliko razrješava sve stalne zastupnike, Skupština tada bira nove stalne zastupnike s punim mandatom, a ukoliko razrješava pojedine stalne zastupnike, Skupština bira nove stalne zastupnike na vrijeme do isteka mandata u čiji su sastav birani.
 
-Članak 28.
+Članak 32.
 
 (1) Stalni zastupnici obavljaju izvršne funkcije i druge funkcije određene ovim Statutom.
 
@@ -252,7 +278,7 @@ Zastupnici Udruge
  - upravljaju imovinom Udruge,
  - obavljaju i druge poslove predviđene Statutom i Pravilima i smjernicama o radu Udruge.
 
-Članak 29.
+Članak 33.
 
 (1) Privremenim zastupnicima prestaje mandat:
  - razrješenjem od strane Skupštine,
@@ -263,20 +289,20 @@ Zastupnici Udruge
 
 (3) Skupština može izvanredno razriješiti privremenog zastupnika ukoliko ne obavljaja dužnosti u skladu s odlukom Skupštine i sa Statutom ili šteti ugledu Udruge.
 
-Članak 30.
+Članak 34.
 
 (1) Privremeni zastupnik obavlja izvršne funkcije i druge funkcije određene odlukom Skupštine.
 
 (2) Privremeni zastupnici mogu zastupati Udrugu isključivo vezano uz odluku Skupštine za koju su izabrani, a sukladno Statutu i Pravilima i smjernicama za rad Udruge.
 
-Članak 31.
+Članak 35.
 
 Za svoj su rad zastupnici odgovorni Skupštini te na svakoj sjednici Skupštine podnose Skupštini izvješće o svom radu. 
 
 
 VII. IMOVINA I FINANCIJSKO POSLOVANJE UDRUGE
 
-Članak 32.
+Članak 36.
 
 Imovinu Udruge čine:
  - novčana sredstva koja je Udruga stekla uplatom članarina, dobrovoljnim prilozima i darovima, 
@@ -285,30 +311,30 @@ Imovinu Udruge čine:
  - nekretnine, 
  - druga imovinska prava.
 
-Članak 33.
+Članak 37.
 
 Raspodjela ukupnih sredstava vrši se financijskim planom Udruge sukladno godišnjem programu. Naredbodavac za izvršenje financijskog plana su tri.
 
-Članak 34.
+Članak 38.
 Knjigovodstveno-financijsko poslovanje Udruge vodi se u skladu sa zakonskim i podzakonskim propisima RH.
 
-Članak 35.
+Članak 39.
 Udruga može stjecati pokretnu i nepokretnu imovinu. Skupština odlučuje o stjecanju, prodaji, prijenosu na drugu pravnu osobu ili davanju u zakup nepokretne i pokretne imovine.
 
 
 VIII. PRESTANAK RADA UDRUGE
 
-Članak 36.
+Članak 40.
 
 Udruga prestaje s radom odlukom Skupštine ili iz razloga predviđenih zakonom. U slučaju prestanka postojanja Udruge preostala imovina će pripasti srodnoj organizaciji po izboru Skupštine ili likvidatora Udruge, u slučaju da se Skupština nije sazvala u za to zakonom predviđenom roku. 
 
-Članak 37.
+Članak 41.
 Likvidatora Udruge imenuje i opoziva Skupština. Likvidator zastupa Udrugu u postupku likvidacije te se otvaranjem likvidacijskog postupka upisuje u Registar udruga kao osoba ovlaštena za zastupanje Udruge do okončanja postupka likvidacije i brisanja Udruge iz Registra udruga.
 
 
 X. ZAVRŠNE ODREDBE
 
-Članak 38.
+Članak 42.
 
 Statut Udruge stupa na snagu s danom registracije Udruge pri nadležnom tijelu.
 
