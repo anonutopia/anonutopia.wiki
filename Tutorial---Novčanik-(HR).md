@@ -6,11 +6,12 @@ Ukoliko ste prvi puta na ovoj stranici najvjerovatnije želite izraditi novi nov
 
 * Kliknite na gumb **Novi**.
 
-![Kriptokuna Wallet Seed](https://s22.postimg.cc/52o4nskep/Capture.png)
+![Kriptokuna Novčanik - Kreiranje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/izrada.png)
 
 Pojavit će Vam se ovakav ekran. Ove nasumično izabrane riječi se zovu _seed_. 
  
-:warning: **Izrazito je važno da ove riječi pohranite na sigurno mjesto i da nitko osim Vas nema pristup njima.** :warning:
+:warning: **Izrazito je važno da ove riječi pohranite na sigurno mjesto 
+i da nitko osim Vas nema pristup njima!** :warning:
 
 Ove riječi su ključ za ulazak u Vaš novčanik i pomoću njih se dobiva pravo upravljanja svim sredstvima unutar Vašeg novčanika. Stoga preporučujemo da ih napišete na papir i spremite u sef, ili isklesate u kamen i zakopajte ili kako Vama već odgovara, samo ih čuvajte kako god znate. Ako je _seed_ izgubljen, nitko više nema pristup tom računu.
 
@@ -26,7 +27,7 @@ Ove riječi su ključ za ulazak u Vaš novčanik i pomoću njih se dobiva pravo 
 
 Na brzinu prođimo osnovne elemente početnog sučelja s kojim se surećete prvi puta nakon izrade novčanika.
 
-![Kriptokuna Novčanik Sučelje](https://s22.postimg.cc/uvskxqfmp/Capture.png)
+![Kriptokuna Novčanik - Sučelje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/novcanik.png)
 
 1. **Izbornik** - Ovdje možete posjetiti nekoliko bitnih stranica za upravljanje tokenima unutar novčanika
 2. **QR Kod** - Ovaj kod možete pokazati korisniku koji Vam želi uplatiti sredstva na račun, jednostavnim skeniranjem se upisuje adresa računa.
@@ -38,13 +39,13 @@ Na brzinu prođimo osnovne elemente početnog sučelja s kojim se surećete prvi
 ## Vraćanje računa
 Ukoliko želite svom računu pristupiti sa drugog mjesta (drugi browser ili drugi uređaj), vraćanje računa će Vam biti korisna funkcija. 
 
-![Kriptokuna Novčanik Vraćanje](https://s22.postimg.cc/m5vhwu0pd/Capture.2_PNG.png)
+![Kriptokuna Novčanik - Vraćanje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/vracanje.png)
 
 * Otvorite stranicu https://novcanik.kriptokuna.com i kliknete na gumb **Vrati**. 
 * Kako bi vratili novčanik, odnosno povezali se na već postojeći novčanik s novim uređajem, trebate upisati _seed_. Zatim kliknuti na gumb **Nastavi**.
 * Sljedeća stranica Vas traži da postavite lozinku kako bi zaštitili novčanik na novom uređaju. Nakon upisanih lozinaka možete kliknuti gumb **Završi**.
 
-**Čestitamo, uspješno ste se spojili na Vaš Kriptokuna novčanik**  :tada:
+**Čestitamo, uspješno ste se spojili na Vaš Kriptokuna novčanik!**  :tada:
 
 **Napomena**: Ovdje upisane lozinke ne moraju biti jednake kao i one koje su upisane prilikom kreiranja novčanika. Moguće je imati različite lozinke za isti novčanik na zasebnim uređajima. Svaki puta kada se vraća račun upisuje se lozinka samo za taj uređaj. 
 
@@ -53,20 +54,20 @@ Ukoliko želite svom računu pristupiti sa drugog mjesta (drugi browser ili drug
 ## Slanje s računa
 Slanje sredstava na drugi račun je vrlo jednostavno i za to Vam je potrebna samo adresa primatelja. Naravno uz preduvjet da imate sredstava na računu koja možete poslati  :smile:.
 
-![Slanje sa Kriptokuna Novčanika](https://s22.postimg.cc/949t7erv5/Capture3.png) 
+![Kriptokuna Novčanik - Slanje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/slanje.png) 
 
 **Slanje sredstava u tri koraka:**
 1. Izabrati valutu
 2. Upisati adresu primatelja i iznos
 3. Kliknuti **Izvrši plaćanje**
 
-**Napomena:** Za svaku transakciju postoji fee (provizija) koju treba platiti. U slučaju ANOTE provizija iznosi 0.3 ANO, za ostale kriptovalute je fee drukčiji u nekima čak nije fiksan nego dinamičan. Upravo zbog tog razloga u ovom primjeru mogu poslati maksimalno 4.7 ANO, a ne 5.0 ANO, da bi se s ostatkom pokrila provizija.
+**Napomena:** Za svaku transakciju postoji fee (provizija) koju treba platiti. U slučaju Anote provizija iznosi 0.3 ANO, za ostale kriptovalute je fee drukčiji u nekima čak nije fiksan nego dinamičan. Upravo zbog tog razloga u ovom primjeru mogu poslati maksimalno 4.7 ANO, a ne 5.0 ANO, da bi se s ostatkom pokrila provizija.
 
 
 ## Uplate na račun
 Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša adresa, odnosno adresa Vašeg novčanika. Kao što ste vidjeli prije u brzom pregledu sučelja, čim otvorite web novčanik na lijevoj stranici se može kopirati adresa Vašeg novčanika koju trebate poslati onome tko Vam želi uplatiti sredstva.
 
-![Uplata Sredstava - Kriptokuna Novčanik](https://s22.postimg.cc/789paf2yp/Capture.png)
+![Uplata Sredstava - Kriptokuna Novčanik](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/uplata.png)
 
 **Napomena:** S obzirom da naši tokeni nisu na istoj platformi kao BTC ili pak ETH Vaš novčanik ima više od jedne adrese, tj. za svaku od tih platformi po jednu adresu. Iznad QR koda se nalaze linkovi za promjenu adresa.
 
@@ -74,8 +75,10 @@ Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša ad
 ## Profit
 Anota token je dizajniran tako da omogućuje različite načine zarade, bilo čuvanjem tokena ili preporučivanjem naših stranica i novčanika poznanicima. 
 
+![Kriptokuna Novčanik - Profit](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/profit.png)
+
 U izborniku "Profit" u Vašem novčaniku vidite sljedeće elemente:
-1. **ANOTE Zarada** - Ovdje vam se prikazuje zarada od čuvanja Anota i referrala.
+1. **Anote Zarada** - Ovdje vam se prikazuje zarada od čuvanja Anota i referrala.
 2. **Referral Program** - Ovdje možete jednostavno kopirati Vaš referral link.
 3. **Isplate** - Ovdje možete isplatiti profit u Vaš novčanik. 
 
@@ -83,15 +86,32 @@ U izborniku "Profit" u Vašem novčaniku vidite sljedeće elemente:
 
 Samim čuvanjem ("holdanjem") Anote ostvarujete dobit. Kada god netko kupi Anota tokene, mali dio od iznosa kupnje se podjeli sa postojećim korisnicima ("holderima"), razmjerno količini Anota koje čuvaju, u valuti u kojoj je kupnja provedena.
 
+U elementu Holding zarada možete vidjeti koliko ste dosad zaradili samim holdanjem Anote, u trenutno dostupnim kriptovalutama (Waves, Bitcoin, Ether). 
+
 **Referral zarada**
 
 S obzirom da koristimo viralni pristup, preporuka korisnika nam je svakako bitna stavka, koja zaslužuje adekvatnu nagradu. Program preporuke ("referral") omogućuje vam da zarađujete dijeljenjem vašeg referral linka svima koji bi mogli biti zainteresirani za djelovanje Anonutopije, kupovinu i korištenje naših kriptovaluta te ostalih proizvoda. 
 
-Vi kao preporučitelj imate pravo na 20% prihoda od ukupnog zbroja Anota koje je kupio Vaš referral, tj. osoba kojoj ste preporučili, i to ne jednokratno, nego zauvijek! Vaša zarada od preporuka prikazuje se u elementu ANOTE Zarada, u valuti u kojoj je kupnja provedena. 
+Vi kao preporučitelj imate pravo na 20% prihoda od ukupnog zbroja Anota koje je kupio Vaš referral, tj. osoba kojoj ste preporučili, i to ne jednokratno, nego zauvijek! Vaša zarada od preporuka prikazuje se u elementu Anote Zarada, u valuti u kojoj je kupnja provedena. 
 
 Postupak preporuke je jednostavan:
  - kopirate **referral link** iz elementa i pošaljete ga onima kojima preporučujete, ili podijelite na društvenim mrežama. 
 
-Ovaj će link dovesti Vašu publiku na naslovnicu stranice kriptokuna.com. No referral program radi i ako želite nekome preporučiti bilo koju od naših stranica ili sam novčanik. Tada samo na link koji želite podijeliti trebate dopisati: **?r=AdresaVašegNovčanika**, npr.: https://novcanik.kriptokuna.com/?r=3PDssdfsdfsdfkF2G98d38Dagsss (naravno, ne zaboravite staviti adresu _Vašeg_ novčanika! :smile:)
+Ovaj će link dovesti Vašu publiku na naslovnicu stranice kriptokuna.com. No referral program radi i ako želite nekome preporučiti bilo koju od naših stranica ili sam novčanik. Tada samo na link koji želite podijeliti trebate dopisati: **?r=AdresaVašegNovčanika**, npr.: https://novcanik.kriptokuna.com/?r=3AGssdfsdfsdfkF2G98d38Dagsss (naravno, ne zaboravite staviti adresu _Vašeg_ novčanika! :smile:)
 
 ## Mjenjačnica
+Kriptokuna novčanik sadrži i integriranu mjenjačnicu, u kojoj trenutno možete zamijeniti kriptovalute (Waves, Bitcoin, Ether) za Anotu. U elementu "Cijene Anote" možete vidjeti trenutne cijene Anote u eurima i kriptovalutama. 
+
+Sam proces zamjene valuta vrlo je jednostavan.
+
+![Kriptokuna Novčanik - Mjenjačnica](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/mjenjacnica.png)
+
+* U elementu "Zamjena valute" odaberete koju valutu želite promijeniti u koju drugu
+* Upišete iznos (koji ne može biti veći od onoga što imate u novčaniku) 
+* Kliknete **Napravi zamjenu**. 
+
+Prilikom upisa iznosa, u Kalkulatoru s desne strane pokazuje Vam se **Iznos Anota** koje dobijete po trenutnoj cijeni. Također, budući da je Anota dizajnirana tako da ima pretprogramiran rast s konačnom predviđenom vrijednošću od **14 EUR** u trenutku njene stabilizacije, Kalkulator Vam daje i podatak predviđanja koliko će iznos koji ste zamijenili vrijediti u budućnosti, kada se Anota stabilizira. 
+
+**Čestitamo, sada ste spremni u potpunosti koristiti Kriptokuna novčanik!** 
+ 
+Za sva dodatna pitanja i korisničku podršku obratite nam se na našoj [Telegram Grupi](https://t.me/AnonutopiaHrvatska).
