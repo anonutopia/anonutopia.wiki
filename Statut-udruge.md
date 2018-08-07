@@ -203,7 +203,7 @@ Tijelo upravljanja Udrugom je Skupština.
 (1) Sjednicu Skupštine vode moderatori Skupštine na prijedlog Savjeta Udruge ili bilo kojeg člana, a koje potvrđuje Skupština. 
 
 (2) O radu sjednice Skupštine vodi se zapisnik, koji se trajno čuva u arhivi Udruge.
-.
+
 Članak 27.
 
 Skupština Udruge:
