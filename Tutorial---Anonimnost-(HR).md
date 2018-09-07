@@ -6,6 +6,7 @@ Važno je imati na umu razliku između privatnosti i anonimnosti. Ukratko, nešt
 
 ## Osobna sigurnost
 Anonimnost na mreži omogućuje sigurnost pojedinca na sve više razina. Od toga da omogućuje sigurnu slobodu govora i zaštitu za zviždače do zaštite osobnog identiteta pred internet trolovima, cyber-kriminalcima i korporacijama opasnih namjera. Oni koji još uvijek smatraju da nemaju ništa za kriti, trebaju istražiti i razmisliti o mogućim posljedicama krađe njihovih identiteta ili manipulacije njihovim podacima.
+
 U kontekstu kriptovaluta anonimnost je ključna za sigurnost budući da se radi o relativno novom području za kojim pravne regulative na nacionalnim i globalnim razinama još uvijek kaskaju i zaobilaze ga. Transakcije na blockchainu su anonimne, ali su transparentne te svatko može vidjeti čitavu povijest transakcija, pa i Vaših. Sigurnost Vaših sredstava u novčaniku prvenstveno je na Vama, a anonimnost tu pomaže tako što odvaja Vaš offline identitet od online transakcija Vaših sredstava. Primjerice, ako je objavljena veza između Vašeg imena i prezimena te vaše adrese novčanika, netko može vrlo jednostavno vidjeti koliko imate sredstava u kriptovalutama i olakšati mu da Vam ta sredstva ukrade. A krađe kriptovaluta su trenutno praktički u potpunosti izvan mogućnosti ikakve pravne zaštite ili osiguranja.  
 
 ## Zaštita od masovnog nazdora i kontrole
