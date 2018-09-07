@@ -36,6 +36,8 @@ Da biste sačuvali anonimnost u moblinim komunikacijama, prije svega je potrebno
 
 Druga je stavka nabava SIM kartice, tj. broja telefona, što također trebate učiniti tako da ne ostavljate svoje podatke - gotovinom kupite start paket sa SIM karticom.    
 
+Kako povećati anonimnost na Android platformi - [ovdje](https://techwiser.com/wrapping-up-effective-ways-to-stay-anonymous-on-android/)
+
 ### Enkriptirane poruke i pozivi
 
 - Signal
