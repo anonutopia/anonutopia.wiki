@@ -28,7 +28,7 @@ Anonimnost je danas postala nužno oruđe za slobodu, no da bi takva sloboda uop
 
 Imajući u vidu odgovornu anonimnost, u nastavku donosimo savjete kako postići i očuvati anonimnost (a i privatnost) u digitalnoj komunikaciji i javnom djelovanju. Napominjemo da je apsolutnu anonimnost nemoguće postići, no praćenje ovih uputa u dobroj mjeri vas mogu zaštititi od znatiželjnih pojedinaca i skupina. Također, ovaj će se tutorijal mijenjati kako se budu razvijala bolja rješenja za čuvanje anonimnosti, privatnosti i sigurnosti.
 
-## Online alter-ego i pseudonimi
+## Pseudonimi i lozinke
 
 ## Mobilne komunikacije
 
