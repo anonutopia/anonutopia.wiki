@@ -17,6 +17,7 @@ This paper proposes a way to establish a decentralized social system based on av
 * Transport
 * Housing
 * Communications
+* Commerce
 
 ## Social Services
 
