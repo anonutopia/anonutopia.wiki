@@ -1,1 +1,0 @@
-popis ideja za projekte, akcije i sl.
