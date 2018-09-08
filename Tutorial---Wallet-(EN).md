@@ -23,13 +23,13 @@ These words are the key for using your wallet and they give all privileges for m
 
 **Notice**: In order to save your wallet in your browser, you need to have cookies for our sites enabled. If you want to create a new wallet on the same device/browser, you have to delete cookies of our sites, or open it in a "private browsing" mode.
 
-## Brzi pregled sučelja
+## Interface overview
 
-Na brzinu prođimo osnovne elemente početnog sučelja s kojim se surećete prvi puta nakon izrade novčanika.
+Let's do a quick overview of the wallet interface you encounter first after creating your wallet. 
 
-![Kriptokuna Novčanik - Sučelje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/novcanik.png)
+![Anonutopia Wallet - Interface](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/novcanik.png)
 
-1. **Izbornik** - Ovdje možete posjetiti nekoliko bitnih stranica za upravljanje tokenima unutar novčanika
+1. **Menu** - Ovdje možete posjetiti nekoliko bitnih stranica za upravljanje tokenima unutar novčanika
 2. **QR Kod** - Ovaj kod možete pokazati korisniku koji Vam želi uplatiti sredstva na račun, jednostavnim skeniranjem se upisuje adresa računa.
 3. **Adresa računa** - Ovo je Vaš broj računa, na njega se uplaćuju sva sredstva. Ovaj niz znakova možete poslati svakome tko Vam želi poslati tokene. Za razliku od seeda Vaš račun ne može biti ugrožen ako se javno objavi ovaj "ključ" odnosno adresa.
 4. **Stanje računa** - Ovdje možete vidjeti Vaše trenutno stanje svih tokena koje ovaj novčanik podržava.
