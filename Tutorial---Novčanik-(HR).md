@@ -70,7 +70,7 @@ Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša ad
 
 Klikom na "Transakcije" u izborniku otvara se novi tab u browseru na stranicu u [Waves Exploreru](http://wavesexplorer.com/) gdje možete vidjeti povijest svih transakcija na Vašem računu.
 
-**Napomena:** U popisu Vaših transakcija možete naići i na neobične transakcije koje su uglavnom vezane uz spam tokene te se takvi tokeni ne prikazuju u Stanju računa u novčaniku. _Takvi su tokeni često vezani uz prevare, te radi vlastite sigurnosti izbjegavajte klikanje takvih tokena, a **nipošto slanje podataka poput seeda ili lozinke**!_
+**Napomena:** U popisu Vaših transakcija možete naići i na neobične transakcije koje su uglavnom vezane uz spam tokene te se takvi tokeni ne prikazuju u Stanju računa u novčaniku. _Takvi su tokeni često vezani uz prevare, te radi vlastite sigurnosti izbjegavajte klikanje priloženih linkova, a **nipošto nemojte na te adrese slati podatke poput seeda ili lozinke**!_
 
 ## Profit
 Anota token je dizajniran tako da omogućuje različite načine zarade, bilo čuvanjem tokena ili preporučivanjem naših stranica i novčanika poznanicima. 
