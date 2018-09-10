@@ -48,16 +48,18 @@ Ukoliko želite svom računu pristupiti sa drugog mjesta (drugi browser ili drug
 **Napomena**: Ovdje upisane lozinke ne moraju biti jednake kao i one koje su upisane prilikom kreiranja novčanika. Moguće je imati različite lozinke za isti novčanik na zasebnim uređajima. Svaki puta kada se vraća račun upisuje se lozinka samo za taj uređaj. 
 
 ## Slanje s računa
-Slanje sredstava na drugi račun vrlo je jednostavno i za to Vam je potrebna samo adresa primatelja. Naravno uz preduvjet da imate sredstava na računu koja možete poslati  :smile:.
+Slanje sredstava na drugi račun vrlo je jednostavno i za to Vam je potrebna samo adresa primatelja. Naravno uz preduvjet da imate sredstva na računu koja možete poslati  :smile:.
 
 ![Kriptokuna Novčanik - Slanje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/slanje.png) 
 
 **Slanje sredstava u par koraka:**
-1. Izabrati valutu
-2. Upisati adresu primatelja i iznos
-3. Kliknuti **Izvrši plaćanje**
-4. 
+ - Izabrati valutu.
+ - Upisati adresu primatelja i iznos.
+ - Kliknuti **Izvrši plaćanje**. Otvorit će Vam se prozor za potvrdu transakcije.
+ - Klikom na **Podešavanje Naknade** možete vidjeti iznos naknade za transakciju u svim dostupnim kriptovalutama i odabrati u kojoj ćete kriptovaluti platiti naknadu.
+ - Kada ste provjerili podatke o plaćanju, kliknite **Izvrši plaćanje** za finalizaciju transakcije, ili **Otkaži** ako ste se predomislili. 
 
+**Napomena**: Ne zaboravite provjeriti imate li dovoljno sredstava za platiti naknadu za transakciju u valuti koju odaberete. 
 
 ## Uplate na račun
 Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša adresa, odnosno adresa Vašeg novčanika. Kao što ste vidjeli prije u brzom pregledu sučelja, čim otvorite web novčanik na lijevoj stranici možete kopirati adresu Vašeg novčanika te je poslati onome tko Vam želi uplatiti sredstva ili možete dati skenirati svoj QR kod.
@@ -70,7 +72,7 @@ Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša ad
 
 Klikom na "Transakcije" u izborniku otvara se novi tab u browseru na stranicu u [Waves Exploreru](http://wavesexplorer.com/) gdje možete vidjeti povijest svih transakcija na Vašem računu.
 
-**Napomena:** U popisu Vaših transakcija možete naići i na neobične transakcije koje su uglavnom vezane uz spam tokene te se takvi tokeni ne prikazuju u Stanju računa u novčaniku. _Takvi su tokeni često vezani uz prevare, te radi vlastite sigurnosti izbjegavajte klikanje priloženih linkova, a **nipošto nemojte na te adrese slati podatke poput seeda ili lozinke**!_
+**Napomena:** U popisu Vaših transakcija možete naići i na neobične transakcije koje su uglavnom vezane uz spam tokene te se takvi tokeni ne prikazuju u Stanju računa u novčaniku. _Takvi su tokeni često vezani uz prevare, te radi vlastite sigurnosti izbjegavajte klikanje takvih tokena, a **nipošto slanje podataka poput seeda ili lozinke**!_
 
 ## Profit
 Anota token je dizajniran tako da omogućuje različite načine zarade, bilo čuvanjem tokena ili preporučivanjem naših stranica i novčanika poznanicima. 
