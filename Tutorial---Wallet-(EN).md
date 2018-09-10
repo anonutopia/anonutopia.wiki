@@ -29,23 +29,22 @@ Let's do a quick overview of the wallet interface you encounter first after crea
 
 ![Anonutopia Wallet - Interface](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/novcanik.png)
 
-1. **Menu** - Ovdje možete posjetiti nekoliko bitnih stranica za upravljanje tokenima unutar novčanika
-2. **QR Kod** - Ovaj kod možete pokazati korisniku koji Vam želi uplatiti sredstva na račun, jednostavnim skeniranjem se upisuje adresa računa.
-3. **Adresa računa** - Ovo je Vaš broj računa, na njega se uplaćuju sva sredstva. Ovaj niz znakova možete poslati svakome tko Vam želi poslati tokene. Za razliku od seeda Vaš račun ne može biti ugrožen ako se javno objavi ovaj "ključ" odnosno adresa.
-4. **Stanje računa** - Ovdje možete vidjeti Vaše trenutno stanje svih tokena koje ovaj novčanik podržava.
-5. **Obrazac uplate** - Pomoću ovog obrasca možete poslati tokene sa svog računa na drugi, mogućnost koju ćete sigurno često koristiti.
+1. **Menu** - The list of features of your wallet.
+2. **QR Code** - You can show this code to anyone who wants to transfer funds to your wallet with a smartphone. With a simple scan of the QR code you get the wallet address.
+3. **Wallet address** - This is your account number. You can show it to anyone who wants to send you some tokens, without worries about the safety of your wallet or your funds.
+4. **Account balance** - Here you can see the amount of (currently supported) cryptocurrencies you have in this wallet. 
+5. **Payment** - You can use this applet to send your tokens to other accounts. 
 
-
-## Vraćanje računa
-Ukoliko želite svom računu pristupiti sa drugog mjesta (drugi browser ili drugi uređaj), vraćanje računa će Vam biti korisna funkcija. 
+## Importing wallet
+If you want to access your account in another browser or on another device, you need to import it.
 
 ![Kriptokuna Novčanik - Vraćanje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/vracanje.png)
 
-* Otvorite stranicu https://novcanik.kriptokuna.com i kliknete na gumb **Vrati**. 
-* Kako bi vratili novčanik, odnosno povezali se na već postojeći novčanik s novim uređajem, trebate upisati _seed_. Zatim kliknuti na gumb **Nastavi**.
-* Sljedeća stranica Vas traži da postavite lozinku kako bi zaštitili novčanik na novom uređaju. Nakon upisanih lozinaka možete kliknuti gumb **Završi**.
+* Open the link https://wallet.anonutopia.com and click **Import**. 
+* Enter the _seed_ of your wallet from your backup and click **Next**.
+* Enter a password for this device/browser twice  and click **Finish**.
 
-**Čestitamo, uspješno ste se spojili na Vaš Kriptokuna novčanik!**  :tada:
+**Congratulations, you have successfully imported your wallet**  :tada:
 
 **Napomena**: Ovdje upisane lozinke ne moraju biti jednake kao i one koje su upisane prilikom kreiranja novčanika. Moguće je imati različite lozinke za isti novčanik na zasebnim uređajima. Svaki puta kada se vraća račun upisuje se lozinka samo za taj uređaj. 
 
