@@ -46,7 +46,7 @@ If you want to access your account in another browser or on another device, you 
 
 **Congratulations, you have successfully imported your wallet**  :tada:
 
-**Napomena**: Ovdje upisane lozinke ne moraju biti jednake kao i one koje su upisane prilikom kreiranja novčanika. Moguće je imati različite lozinke za isti novčanik na zasebnim uređajima. Svaki puta kada se vraća račun upisuje se lozinka samo za taj uređaj. 
+**Notice**: The passwords you enter here do not have to be the same as the ones when you created your wallet. Ovdje upisane lozinke ne moraju biti jednake kao i one koje su upisane prilikom kreiranja novčanika. Moguće je imati različite lozinke za isti novčanik na zasebnim uređajima. Svaki puta kada se vraća račun upisuje se lozinka samo za taj uređaj. 
 
 
 
