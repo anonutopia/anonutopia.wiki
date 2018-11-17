@@ -1,68 +1,102 @@
 # How to use Anonutopia Wallet
 
-We designed Anonutopia Wallet to be intuitive and pretty simple to use. Wallet's website is: https://wallet.anonutopia.com.
+[Anonutopia Wallet](https://wallet.anonutopia.com) is the official wallet app for handling your Anonutopia cryptocurrencies (Anote, CryptoEuro, CryptoUSD, CryptoKuna, CryptoDinar etc.). We designed it to be intuitive and easy to use for wide audiences, with a multi-currency support for storing also some of the better known cryptocurrencies such as Bitcoin, Ethereum, or Waves (and this list will be growing).  
 
-## Creating account
-If you're visiting this site, you probably want to create a new wallet for storing your Anonutopia tokens (Anote, CryptoEuro, CryptoUSD, CryptoKuna, CryptoDinar etc.) as well some of the better known cryptocurrencies such as Bitcoin, Ethereum, and Waves (and this list will be growing).
+## Creating an account
 
-* Click the button **New Wallet**.
+If you're here for the first time, here's how to create a new wallet. 
 
-![Anonutopia Wallet - Create](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/izrada.png)
+* Click the button **Create**. This screen will appear.
 
-This screen will appear. These randomly selected words are called _seed_. 
- 
-:warning: **It is extremely important to store these words in a safe place that nobody except you has access to!** :warning:
+![Anonutopia Wallet - Creating](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/izrada.png)
 
-These words are the key for using your wallet and they give all privileges for managing your funds. Therefore we strongly recommend that you write them on a piece of paper and place them in a safe, or carve them in a stone and bury them somewhere, or pick your own inventive way of safekeeping these words. _If your seed is lost, you will not be able to retrieve your account, and if it is stolen, all your funds are lost!_ 
- 
-* After you have saved your seed, click **Next**.
-* A new element opens where you have to enter _your seed_. This is the step where you check whether you have copied it well. After entering the seed, click **Next**. 
-* In the next page you need to enter a password for protecting your wallet on this device. Enter your password two times and click **Finish**. 
+* Copy these 15 words (called _**seed**_) by clicking on the button **Copy** and paste them somewhere else (e.g. a text editor).
+  * We have disabled the option of pasting directly for security purposes, to avoid having your seed stolen from your clipboard. 
+  * For additional safety, we recommend writing these words on a piece of paper and entering them manually.  
+* After you have copied your seed, click **Next**.
+* A new page opens where you have to enter _your seed_. After entering the seed, click **Next**.
+  * Watch out for those pesky additional spaces or line breaks at the beginning or the end of the string. Clear them if you copied them by accident.     
+* In the next page you need to enter a password for protecting your wallet on this device or browser. Enter your password two times and click **Finish**. 
 
 **Congratulations, you have successfully created your Anonutopia Wallet!**  :tada:
 
 **Notice**: In order to save your wallet in your browser, you need to have cookies for our sites enabled. If you want to create a new wallet on the same device/browser, you have to delete cookies of our sites, or open it in a "private browsing" mode.
 
-## Interface overview
+## Securing your wallet
 
-Let's do a quick overview of the wallet interface you encounter first after creating your wallet. 
+We made the wallet so it can be used anonymously, but for the safety of your assets in return you have to follow some basic guidelines.
 
-![Anonutopia Wallet - Interface](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/novcanik.png)
+### Managing your seed
 
-1. **Menu** - The list of features of your wallet.
-2. **QR Code** - You can show this code to anyone who wants to transfer funds to your wallet with a smartphone. With a simple scan of the QR code you get the wallet address.
-3. **Wallet address** - This is your account number. You can show it to anyone who wants to send you some tokens, without worries about the safety of your wallet or your funds.
-4. **Account balance** - Here you can see the amount of (currently supported) cryptocurrencies you have in this wallet. 
-5. **Payment** - You can use this applet to send your tokens to other accounts. 
+**Seed** is a backup phrase for your wallet consisting of 15 words by which you can retrieve your unique **wallet address** and access your assets on different devices. 
 
+**It is extremely important to store these words in a safe place that nobody except you has access to!** 
+
+These words are the key for using your wallet and they give all privileges for managing your funds. Therefore we strongly recommend that you write them on a piece of paper and place them in a safe/deposit box, or carve them in a stone and bury them somewhere, or pick your own inventive way of safekeeping these words. These words cannot be changed later.
+
+:warning: **If your seed is lost, you will not be able to retrieve your account or your funds. If it is stolen, someone else can easily take all your assets!** :warning:
+
+If you suspect that someone got access to your seed, or you made them public by mistake, _**immediately**_ create a new account, transfer all your funds to the new account, and this time make sure your seed is safe. 
+
+### Managing your password
+
+The password you entered while creating your wallet protects your wallet only on the particular device/browser. If you want to import your wallet on another device or in another browser, you do not have to enter the same password - you can have different passwords for the same wallet on different devices/browsers.
+
+**If you lose your password, no worries!** :wink: Just delete our sites' cookies, go to the wallet page, import your wallet with your seed phrase, and enter a new password.    
+
+### General safety guidelines
+
+In order to avoid various phishing scams, before doing anything with your wallet:
+* Do not open your wallet on public WiFi networks or on someone else's devices.  
+* Make sure that the address in your browser's address bar is _**precisely**_ the official one - https://wallet.anonutopia.com/
+* Check that your connection is secure - you should have a closed lock icon somewhere in the address bar. 
+* Update your browser, OS, and security tools regularly.
+* Use official security software.
+* Do not open e-mails from unknown senders.
+ 
 ## Importing wallet
 If you want to access your account in another browser or on another device, you need to import it.
 
-![Kriptokuna Novčanik - Vraćanje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/vracanje.png)
+![Anonutopia Wallet - Importing](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/vracanje.png)
 
 * Open the link https://wallet.anonutopia.com and click **Import**. 
-* Enter the _seed_ of your wallet from your backup and click **Next**.
-* Enter a password for this device/browser twice  and click **Finish**.
+* Enter your wallet's _seed_ from your backup and click **Next**.
+* Enter a password for this device/browser twice and click **Finish**.
 
 **Congratulations, you have successfully imported your wallet**  :tada:
 
-**Notice**: The passwords you enter here do not have to be the same as the ones when you created your wallet. Ovdje upisane lozinke ne moraju biti jednake kao i one koje su upisane prilikom kreiranja novčanika. Moguće je imati različite lozinke za isti novčanik na zasebnim uređajima. Svaki puta kada se vraća račun upisuje se lozinka samo za taj uređaj. 
+## Wallet overview
 
+Let's do a quick overview of the wallet interface. 
 
+![Anonutopia Wallet - Interface](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/novcanik.png)
 
-## Slanje s računa
-Slanje sredstava na drugi račun je vrlo jednostavno i za to Vam je potrebna samo adresa primatelja. Naravno uz preduvjet da imate sredstava na računu koja možete poslati  :smile:.
+1. **Menu** - The list of your wallet's features.
+2. **Receiving** - This element contains your wallet address (i.e. multiple addresses for Waves, Bitcoin, and Ethereum platforms) and QR code.
+3. **Account balance** - Here you can see the amount of (currently supported) cryptocurrencies you have in this wallet.
+4. **Payment** - You can use this applet to send your tokens to other accounts.   
 
-![Kriptokuna Novčanik - Slanje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/slanje.png) 
+## Sending assets
+Sending tokens to other accounts is pretty simple. All you need is the recipient address (and, of course, enough funds in your wallet :smile:)
 
-**Slanje sredstava u tri koraka:**
-1. Izabrati valutu
-2. Upisati adresu primatelja i iznos
-3. Kliknuti **Izvrši plaćanje**
+![Anonutopia Wallet - Sending assets](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/slanje.png) 
 
-**Napomena:** Za svaku transakciju postoji fee (provizija) koju treba platiti. U slučaju Anote provizija iznosi 0.3 ANO, za ostale kriptovalute je fee drukčiji u nekima čak nije fiksan nego dinamičan. Upravo zbog tog razloga u ovom primjeru mogu poslati maksimalno 4.7 ANO, a ne 5.0 ANO, da bi se s ostatkom pokrila provizija.
+Go to the **Payment** applet and: 
 
+1. Choose the currency you want to send.
+2. Enter the recipient address. 
+3. Click **Send Payment**.
 
+A confirmation window will open.
+
+![Anonutopia Wallet - Sending confirmation](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/slanje.png) 
+
+### Transfer fee
+Every transaction of cryptocurrencies is accompanied by a transaction fee. The default fee in the Anonutopia ecosystem is currently 0.3 anotes, but in the confirmation window you can configure to pay the fee in other cryptocurrencies, if you have them in your wallet.
+
+4. If you want to configure the fee, click on **Configure Fee** and choose the currency from the drop-down menu. Else,
+5. Click **Send payment** to confirm sending. 
+    
 ## Uplate na račun
 Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša adresa, odnosno adresa Vašeg novčanika. Kao što ste vidjeli prije u brzom pregledu sučelja, čim otvorite web novčanik na lijevoj stranici se može kopirati adresa Vašeg novčanika koju trebate poslati onome tko Vam želi uplatiti sredstva.
 
