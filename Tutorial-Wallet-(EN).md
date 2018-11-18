@@ -77,7 +77,7 @@ Let's do a quick overview of the wallet interface.
 4. **Payment** - You can use this applet to send your tokens to other accounts.   
 
 ## Sending assets
-Sending tokens to other accounts is pretty simple. All you need is the recipient address (and, of course, enough funds in your wallet :smile:)
+Sending tokens to other accounts is pretty simple. All you need is the recipient address (and, of course, enough funds in your wallet :smile:),
 
 ![Anonutopia Wallet - Sending assets](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/slanje.png) 
 
@@ -85,19 +85,23 @@ Go to the **Payment** applet and:
 
 1. Choose the currency you want to send.
 2. Enter the recipient address. 
+3. Enter the amount.
 3. Click **Send Payment**.
 
 A confirmation window will open.
 
 ![Anonutopia Wallet - Sending confirmation](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/slanje.png) 
 
+***
 ### Transfer fee
 Every transaction of cryptocurrencies is accompanied by a transaction fee. The default fee in the Anonutopia ecosystem is currently 0.3 anotes, but in the confirmation window you can configure to pay the fee in other cryptocurrencies, if you have them in your wallet.
+***
 
-4. If you want to configure the fee, click on **Configure Fee** and choose the currency from the drop-down menu. Else,
-5. Click **Send payment** to confirm sending. 
+5. If you want to configure the fee, click on **Configure Fee** and choose the currency from the drop-down menu. Else,
+6. Click **Send payment** to confirm sending. 
     
-## Uplate na račun
+## Receiving assets
+If someone wants to send you token, all you need to provide is your wallet address. 
 Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša adresa, odnosno adresa Vašeg novčanika. Kao što ste vidjeli prije u brzom pregledu sučelja, čim otvorite web novčanik na lijevoj stranici se može kopirati adresa Vašeg novčanika koju trebate poslati onome tko Vam želi uplatiti sredstva.
 
 ![Uplata Sredstava - Kriptokuna Novčanik](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/uplata.png)
