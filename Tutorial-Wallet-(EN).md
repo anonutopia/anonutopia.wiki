@@ -101,10 +101,15 @@ Every transaction of cryptocurrencies is accompanied by a transaction fee. The d
 6. Click **Send payment** to confirm sending. 
     
 ## Receiving assets
-If someone wants to send you token, all you need to provide is your wallet address. 
-Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša adresa, odnosno adresa Vašeg novčanika. Kao što ste vidjeli prije u brzom pregledu sučelja, čim otvorite web novčanik na lijevoj stranici se može kopirati adresa Vašeg novčanika koju trebate poslati onome tko Vam želi uplatiti sredstva.
+If someone wants to send you token, all you need to provide is your wallet address. You can find your wallet address in the **Receiving** element at the wallet's main page and copy it with a click of the button. The address can also be acquired by scanning the QR code. 
 
 ![Uplata Sredstava - Kriptokuna Novčanik](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/uplata.png)
+
+###Multiple addresses
+
+All Anonutopia's tokens are based on the [Waves platform](https://wavesplatform.com/). Besides Anote nad cryptofiats, you can receive all Waves-based tokens on your main wallet address, but only Waves is currently available in the account balance. 
+
+In addition, you can store Bitcoin and Ethereum in your wallet. 
 
 **Napomena:** S obzirom da naši tokeni nisu na istoj platformi kao BTC ili pak ETH Vaš novčanik ima više od jedne adrese, tj. za svaku od tih platformi po jednu adresu. Iznad QR koda se nalaze linkovi za promjenu adresa.
 
