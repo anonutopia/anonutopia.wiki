@@ -105,13 +105,34 @@ If someone wants to send you token, all you need to provide is your wallet addre
 
 ![Uplata Sredstava - Kriptokuna Novčanik](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/uplata.png)
 
-###Multiple addresses
+### Multiple addresses
 
 All Anonutopia's tokens are based on the [Waves platform](https://wavesplatform.com/). Besides Anote nad cryptofiats, you can receive all Waves-based tokens on your main wallet address, but only Waves is currently available in the account balance. 
 
-In addition, you can store Bitcoin and Ethereum in your wallet. 
+In addition, you can store Bitcoin and Ethereum in your wallet. Since they are different platforms, you have different addresses of your wallet for receiving BTC or ETH.   
 
-**Napomena:** S obzirom da naši tokeni nisu na istoj platformi kao BTC ili pak ETH Vaš novčanik ima više od jedne adrese, tj. za svaku od tih platformi po jednu adresu. Iznad QR koda se nalaze linkovi za promjenu adresa.
+![Uplata Sredstava - Kriptokuna Novčanik](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/uplata.png)
+
+If you want to receive BTC or ETH, just click the appropriate tab above the QR code, and copy the address or scan the QR code. 
+
+**Make sure you provide the appropriate address when receiving tokens from other platforms!**
+
+***
+**Storing other cryptocurrencies**
+
+***
+
+
+We will expand our offer of available currencies in the wallet when enough demand appears. 
+
+## Transfer history
+
+You can check the history of your incoming and outgoing transactions by clicking the link **Transactions** in the wallet's menu.
+
+![Uplata Sredstava - Kriptokuna Novčanik](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/uplata.png)
+
+The link opens a separate window in your browser to [Waves Explorer](http://wavesexplorer.com/) where you can see all transactions on your wallet address, including other Waves-based tokens you receive through mass payments and airdrops.
+
 
 
 ## Profit
