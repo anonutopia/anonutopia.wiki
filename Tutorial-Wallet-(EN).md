@@ -8,7 +8,7 @@ If you're here for the first time, here's how to create a new wallet.
 
 * Click the button **Create**. This screen will appear.
 
-![Anonutopia Wallet - Creating](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/izrada.png)
+![Anonutopia Wallet - Creating](https://github.com/anonutopia/anonutopia/blob/master/docs/wallet/create.png)
 
 * Copy these 15 words (called _**seed**_) by clicking on the button **Copy** and paste them somewhere else (e.g. a text editor).
   * We have disabled the option of pasting directly for security purposes, to avoid having your seed stolen from your clipboard. 
@@ -57,8 +57,6 @@ In order to avoid various phishing scams, before doing anything with your wallet
 ## Importing wallet
 If you want to access your account in another browser or on another device, you need to import it.
 
-![Anonutopia Wallet - Importing](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/vracanje.png)
-
 * Open the link https://wallet.anonutopia.com and click **Import**. 
 * Enter your wallet's _seed_ from your backup and click **Next**.
 * Enter a password for this device/browser twice and click **Finish**.
@@ -69,7 +67,7 @@ If you want to access your account in another browser or on another device, you 
 
 Let's do a quick overview of the wallet interface. 
 
-![Anonutopia Wallet - Interface](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/novcanik.png)
+![Anonutopia Wallet - Interface](https://github.com/anonutopia/anonutopia/blob/master/docs/wallet/wallet.png)
 
 1. **Menu** - The list of your wallet's features.
 2. **Receiving** - This element contains your wallet address (i.e. multiple addresses for Waves, Bitcoin, and Ethereum platforms) and QR code.
@@ -79,7 +77,7 @@ Let's do a quick overview of the wallet interface.
 ## Sending assets
 Sending tokens to other accounts is pretty simple. All you need is the recipient address (and, of course, enough funds in your wallet :smile:),
 
-![Anonutopia Wallet - Sending assets](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/slanje.png) 
+![Anonutopia Wallet - Sending assets](https://github.com/anonutopia/anonutopia/blob/master/docs/wallet/send.png) 
 
 Go to the **Payment** applet and: 
 
@@ -90,7 +88,7 @@ Go to the **Payment** applet and:
 
 A confirmation window will open.
 
-![Anonutopia Wallet - Sending confirmation](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/slanje.png) 
+![Anonutopia Wallet - Sending confirmation](https://github.com/anonutopia/anonutopia/blob/master/docs/wallet/confirmation.png) 
 
 ***
 ### Transfer fee
